@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T11:57:05+00:00",
+ "fetchedAt": "2026-12-17T06:49:54+00:00",
  "channels": [
   {
    "name": "Fireship",
@@ -138,13 +138,13 @@
  "status": [
   {
    "channel": "Fireship",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Prompt Engineering",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Aish Reganti",
@@ -153,23 +153,23 @@
   },
   {
    "channel": "ByteMonk",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Caleb Writes Code",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Cole Medin",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "AI Engineer",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "IBM Technology",
@@ -183,56 +183,68 @@
   },
   {
    "channel": "Nick Saraev",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Matthew Berman",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "AI Explained",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Sam Witteveen",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Theo - t3.gg",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Two Minute Papers",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harkirat Singh",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "CodeWithHarry",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Codebasics",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Krish Naik",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ],
  "videos": [
+  {
+   "id": "Nw1gbMhA894",
+   "channel": "IBM Technology",
+   "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+   "lang": "en",
+   "title": "AI-Powered Phishing Explained",
+   "published": "2026-12-16T17:00:27+00:00",
+   "url": "https://www.youtube.com/shorts/Nw1gbMhA894",
+   "isShort": true,
+   "views": 2004,
+   "description": "AI is making phishing attacks harder to spot. Learn why humans remain the weakest link and how AI changes everything about cybersecurity threats.\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://www.ibm.com/forms/news-mkt-52954\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#AIPhishing #Cybersecurity #AIThreats #EnterpriseSecurit"
+  },
   {
    "id": "WsdgTvE8N4A",
    "channel": "Two Minute Papers",
@@ -254,7 +266,7 @@
    "published": "2026-12-16T09:30:03+00:00",
    "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
    "isShort": false,
-   "views": 819,
+   "views": 8783,
    "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~sehJ6ACpe\n\nWhy would an attacker go after your most secure system when your supplier is easier to reach?\n\nOn this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force, joins host Patrick Lucas Austin to look back at 2026 and ahead to 2027.\n\nFirst, Sophie revisits the trends th"
   },
   {
@@ -290,7 +302,7 @@
    "published": "2026-12-15T22:13:03+00:00",
    "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
    "isShort": true,
-   "views": 7666,
+   "views": 13599,
    "description": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on the internet.\n\nPG on where great startup ideas come from:\n\n“Ideally, the way founders find ideas is the idea grows very organically out of their own experience, right? They're young. There's something they wish existed. They're good at making that kind of thing, so they ju"
   },
   {
@@ -338,7 +350,7 @@
    "published": "2026-12-15T15:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
    "isShort": false,
-   "views": 12494,
+   "views": 17306,
    "description": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations in two weeks that would once have taken a team an entire quarter.\n\nIn this conversation from Startup School Taipei, co-founder Andy Fang joins Garry to talk about how DoorDash found an edge against Uber by focusing on su"
   },
   {
@@ -434,7 +446,7 @@
    "published": "2026-12-15T12:00:27+00:00",
    "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
    "isShort": false,
-   "views": 22584,
+   "views": 30442,
    "description": "Learn more about AI Safety here → https://ibm.biz/~TpTWw2RuA\n\nWhat happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain.\n\n 00:00 – What Is AI Existential Risk?\n 00:54 – Risk 1: AI Misalignme"
   },
   {
@@ -626,7 +638,7 @@
    "published": "2026-12-14T12:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
    "isShort": false,
-   "views": 112719,
+   "views": 138207,
    "description": "Learn more about AI Agent Frameworks here → https://ibm.biz/~Xw201uJfA\n\nBig coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither.\n\n 00:00 – See Why Large Agentic Coding Tasks Break Down\n 00:29 – Compare BMAD vs. GSD for"
   },
   {
@@ -722,7 +734,7 @@
    "published": "2026-12-13T12:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
    "isShort": false,
-   "views": 113242,
+   "views": 117915,
    "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o\n\nWhat if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails.\n\n 00:00 – What Is AI’s Dark Genie Problem?\n 00:49 – See How AI Agents Grant Y"
   },
   {
@@ -938,7 +950,7 @@
    "published": "2026-12-11T17:16:51+00:00",
    "url": "https://www.youtube.com/shorts/_3gYwLZ-9Ms",
    "isShort": true,
-   "views": 4864,
+   "views": 5037,
    "description": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck.\n\nAviern (F26) is building unmanned cargo planes to fly freight to those smaller airports, and to resupply the military where sending a crew is too costly or too risky.\n\nThey designed, built and flew their first self-flying prototype in under two month"
   },
   {
@@ -986,7 +998,7 @@
    "published": "2026-12-11T09:30:11+00:00",
    "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
    "isShort": false,
-   "views": 14434,
+   "views": 14773,
    "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~8QgfmO94f\n\nWhat would it take to slow down AI development?\n\nThis week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's mathematical capabilities renew calls to slow down AI development. The panel weighs what the industry stands t"
   },
   {
@@ -998,7 +1010,7 @@
    "published": "2026-12-11T07:30:30+00:00",
    "url": "https://www.youtube.com/shorts/YPiEuhTc6R8",
    "isShort": true,
-   "views": 7389,
+   "views": 7532,
    "description": "Learn how interviewers catch fake AI resumes by testing your technical depth on multi-agent systems and prompt caching.\n\nMany candidates claim to build complex AI agents to reduce metrics by 200%, but they often crumble when asked about the engineering reality. This video shows you why hiring managers are moving past surface-level project descriptions to verify if you actually understand prompt ca"
   },
   {
@@ -1034,7 +1046,7 @@
    "published": "2026-12-10T18:59:56+00:00",
    "url": "https://www.youtube.com/shorts/bG1TTvhfSkE",
    "isShort": true,
-   "views": 6640,
+   "views": 6870,
    "description": "Building basic AI projects is why your resume is getting skipped. Learn how to move beyond simple prototypes to land jobs.\n\nMost developers can spin up a customer support agent in twenty minutes using tools like Codex. While speed is useful, hiring managers are looking for engineers who build with intention. If your portfolio lacks depth, you will struggle to differentiate yourself in a crowded ma"
   },
   {
@@ -1046,7 +1058,7 @@
    "published": "2026-12-10T18:00:15+00:00",
    "url": "https://www.youtube.com/watch?v=OqS8-u-cJ1I",
    "isShort": false,
-   "views": 42361,
+   "views": 44370,
    "description": "Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp\n\nProjects, datasets, tool stacks, and the prompt from the video: https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/youtube/ai-engineer-projects.md\n\nI've interviewed over 300 AI engineers during my time as a tech lead at AWS and while building my own startup. "
   },
   {
@@ -1070,7 +1082,7 @@
    "published": "2026-12-10T17:00:11+00:00",
    "url": "https://www.youtube.com/shorts/C2cUt8y7uo4",
    "isShort": true,
-   "views": 18349,
+   "views": 18497,
    "description": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. 🔐\n\nSecurity news moves fast. Sign up for a monthly newsletter for security updates from IBM → https://www.ibm.com/forms/news-mkt-52954\n\nAI was used in the creation of the transcript and metadata for this video.\n#SecureCoding #CyberSecurity #DevSecOps #"
   },
   {
@@ -1118,7 +1130,7 @@
    "published": "2026-12-10T12:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
    "isShort": false,
-   "views": 17749,
+   "views": 17945,
    "description": "Learn more about What is AgentOps here → https://ibm.biz/~meTcFaOYo\n\nAI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability. Learn how production agentic AI handles partial failures, shared resources, and human-in-the-loop"
   },
   {
@@ -1142,7 +1154,7 @@
    "published": "2026-12-10T07:40:07+00:00",
    "url": "https://www.youtube.com/shorts/UzQkl_miHsQ",
    "isShort": true,
-   "views": 5890,
+   "views": 5950,
    "description": ""
   },
   {
@@ -1274,7 +1286,7 @@
    "published": "2026-12-09T09:30:15+00:00",
    "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
    "isShort": false,
-   "views": 16587,
+   "views": 16804,
    "description": "Visit Security Intelligence podcast page to get more security content  → https://ibm.biz/~GXzfIqeHR\n\nIf your post-quantum migration plan targets 2030, it may be time to move the date up.\n\nThis week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. Then J.R. Rao sits down with Patrick for a one"
   },
   {
@@ -1322,7 +1334,7 @@
    "published": "2026-12-08T23:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
    "isShort": false,
-   "views": 26713,
+   "views": 27049,
    "description": "Ollama (YC W21) lets developers run open-source AI models on their own laptops with one command.\n\n10 million developers and 180,000 GitHub stars later, the team is still just 16 people.\n\nAt Startup School Taipei, co-founder Michael Chiang sits down with YC Managing Partner Diana Hu to talk about the two-year search that eventually led to Ollama and what it looks like to build a company this lean. "
   },
   {
@@ -1394,7 +1406,7 @@
    "published": "2026-12-08T15:12:35+00:00",
    "url": "https://www.youtube.com/shorts/a22dDbd4__g",
    "isShort": true,
-   "views": 2661,
+   "views": 2680,
    "description": "The best candidates for technical roles often stand out during an interview by sharing unique, memorable learning experiences.\n\nMost interviewers look for more than just textbook answers. This discussion focuses on why specific, non-traditional insights from your past projects or product development cycles leave a lasting impression. When you demonstrate how you synthesized unique information, you"
   },
   {
@@ -1478,7 +1490,7 @@
    "published": "2026-12-08T12:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
    "isShort": false,
-   "views": 36465,
+   "views": 36638,
    "description": "Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj\n\nFive AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us less capable. Graeme Noseworthy decides who made the stronger case.\n\n 00:00 – Enter the Pick a Side AI Debate\n 00:2"
   },
   {
@@ -1502,7 +1514,7 @@
    "published": "2026-12-08T02:09:32+00:00",
    "url": "https://www.youtube.com/shorts/wWvvTEZN1SU",
    "isShort": true,
-   "views": 8095,
+   "views": 8174,
    "description": ""
   },
   {
@@ -1550,7 +1562,7 @@
    "published": "2026-12-07T18:56:55+00:00",
    "url": "https://www.youtube.com/shorts/IK9YQrcP9K8",
    "isShort": true,
-   "views": 4247,
+   "views": 4295,
    "description": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part.\n\nAfter separating from the rocket, a satellite has to stabilize itself with no contact from the ground. Hours later, the team made a connection. About 13 days after that, they turned on the payload and waited for the first signal to come down.\n\nA few weeks later, they did what they describe as a first: connec"
   },
   {
@@ -1598,7 +1610,7 @@
    "published": "2026-12-07T15:28:22+00:00",
    "url": "https://www.youtube.com/shorts/FKqQxbYWzMw",
    "isShort": true,
-   "views": 4959,
+   "views": 4989,
    "description": "OpenAI hires using system design over traditional coding rounds. Learn how this shift impacts your interview preparation strategy.\n\nTop tech companies are moving away from standard algorithmic puzzles to evaluate engineers on scalability and problem-solving. This approach tests your ability to identify system loopholes and handle complex architecture, even for early-career roles. Understanding the"
   },
   {
@@ -1610,7 +1622,7 @@
    "published": "2026-12-07T15:00:29+00:00",
    "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
    "isShort": false,
-   "views": 150490,
+   "views": 153724,
    "description": "This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down. We’re now in another wave, so for our first Paper Club in Cambridge we brought together four speakers from academia and industry to sort out what’s different this time. We cover using online exploration to build robot agents, a year’s worth"
   },
   {
@@ -1682,7 +1694,7 @@
    "published": "2026-12-07T12:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
    "isShort": false,
-   "views": 43970,
+   "views": 44539,
    "description": "Learn more about DevSecOps here → https://ibm.biz/~t6n4TVHxn\n\nSecure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond generated code.\n\n 00:00 – See How AI Agents Expand Software Security Risk\n 01:18 – Understand DevSecOps "
   },
   {
@@ -1754,7 +1766,7 @@
    "published": "2026-12-06T14:00:03+00:00",
    "url": "https://www.youtube.com/shorts/8aKXSTiqVoM",
    "isShort": true,
-   "views": 5212,
+   "views": 5240,
    "description": "Stop worrying about advanced math for your next AI engineering role. Focus on the application layer to build real-world systems.\n\nMost hiring managers at top tech companies are looking for engineers who can deploy models, not researchers who can build them from scratch. I break down why 95 percent of AI engineering jobs prioritize practical implementation over deep theoretical knowledge of the mod"
   },
   {
@@ -1766,7 +1778,7 @@
    "published": "2026-12-06T12:00:05+00:00",
    "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
    "isShort": false,
-   "views": 121698,
+   "views": 122229,
    "description": "Learn more about AI Agents here → https://ibm.biz/~USAQPeWkM\n\nOne LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability.\n\n 00:00 – See Why One LLM Isn't Enough for AI Agents\n 00:43 – Unders"
   },
   {
@@ -1886,7 +1898,7 @@
    "published": "2026-12-04T23:50:36+00:00",
    "url": "https://www.youtube.com/shorts/FZcj_5EorEU",
    "isShort": true,
-   "views": 11385,
+   "views": 11426,
    "description": "RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured $3.8B in launch reservations.\n\nThe founders met studying aerospace engineering in Germany and started their own rocket company after finding out they couldn't work at SpaceX because of US export restrictions.\n\nThey've figured out how to build a much simpler "
   },
   {
@@ -1946,7 +1958,7 @@
    "published": "2026-12-04T17:00:10+00:00",
    "url": "https://www.youtube.com/shorts/XXQ0UUxUV90",
    "isShort": true,
-   "views": 2294,
+   "views": 2313,
    "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas.\n\nIn this clip from IBM's Mixture of Experts podcast, we explore why playing with numbers, symbols, and ideas is more than just creativity. It's an essential part of what makes us human and helps us stay adaptable.\n\nAI ne"
   },
   {
@@ -1970,7 +1982,7 @@
    "published": "2026-12-04T15:00:29+00:00",
    "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
    "isShort": false,
-   "views": 50646,
+   "views": 50977,
    "description": "Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a tenth of the hardware cost.\n\nIn this episode of Built to a Billion, co-founders Alex Haro and Ben Wild tell the story of how they turned an idea many experts thought was im"
   },
   {
@@ -2030,7 +2042,7 @@
    "published": "2026-12-04T09:30:31+00:00",
    "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
    "isShort": false,
-   "views": 14412,
+   "views": 14484,
    "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~0PDbQslg1\n\nThis week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann hypothesis with help from Claude. Next, Kush reflects on what makes mathematics meaningful, tr"
   },
   {
@@ -2126,7 +2138,7 @@
    "published": "2026-12-03T18:00:38+00:00",
    "url": "https://www.youtube.com/watch?v=bqDLbT1X9Y4",
    "isShort": false,
-   "views": 204672,
+   "views": 211844,
    "description": "Join our free 4-week bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp\n\nI've interviewed hundreds of AI engineers, first at AWS and now at my own company. And I've noticed that most candidates know the textbook answers but struggle with real-world engineering decisions.\n\nIn this video, I break down **9 common AI engineering interview questions**, with three levels"
   },
   {
@@ -2186,7 +2198,7 @@
    "published": "2026-12-03T12:00:38+00:00",
    "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
    "isShort": false,
-   "views": 644357,
+   "views": 660894,
    "description": "Learn more about Artificial Intelligence (AI) here → https://ibm.biz/~k5udQ6lJ3\n\nYou don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when human decisions still matter.\n\n 00:00 – Discover the 7 AI Skills You Actually Need\n 01:52 – Build Real AI Liter"
   },
   {
@@ -2282,7 +2294,7 @@
    "published": "2026-12-02T17:45:54+00:00",
    "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
    "isShort": false,
-   "views": 88329,
+   "views": 89351,
    "description": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build Grok. Now he’s building River AI for founders whose token bills are growing and whose own customer data could help them train a better model. River has raised over $1 billion and recently surpassed $100 million in annual recurring revenue.\n\nIn this episode of Lightcone, J"
   },
   {
@@ -2342,7 +2354,7 @@
    "published": "2026-12-02T11:16:24+00:00",
    "url": "https://www.youtube.com/shorts/KHrxjyKXj6o",
    "isShort": true,
-   "views": 4911,
+   "views": 4956,
    "description": "Kiriti Badam (OpenAI Codex) on whether LeetCode still matters, how much to practice, and how OpenAI's interview rounds have changed.\n\nFull conversation: https://youtu.be/QSWCHXccCC4\n\n#leetcode #openai #aiengineer"
   },
   {
@@ -2450,7 +2462,7 @@
    "published": "2026-12-01T18:36:01+00:00",
    "url": "https://www.youtube.com/shorts/7t-cUDouVkw",
    "isShort": true,
-   "views": 41704,
+   "views": 42216,
    "description": "\"Startups are in the perfect position. They've got nothing to lose. They're these little mosquitoes whizzing around instead of giant elephants lumbering.\"\n\nPG's advice for founders building through the AI shift: \"It still works to just think about something you wish existed and just go ahead and make it. In fact, it's better to just do that boldly than try and be cautious.\"\n\n\"Just don't even worry"
   },
   {
@@ -2618,7 +2630,7 @@
    "published": "2026-11-30T15:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=B73FE9Pypt0",
    "isShort": false,
-   "views": 29075,
+   "views": 29191,
    "description": "Supabase (S20) is a backend-as-a-service built around Postgres and it’s completely changed the way companies manage their data. Today they oversee more than 50 million databases and deploy over a million new ones every week - 70% of which are created by AI agents. In this episode of How to Build the Future, co-founders Paul Copplestone and Ant Wilson sat down with YC’s Jared Friedman and Harj Tagg"
   },
   {
@@ -2834,7 +2846,7 @@
    "published": "2026-11-28T15:00:02+00:00",
    "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
    "isShort": false,
-   "views": 119438,
+   "views": 119774,
    "description": "In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness.  \n\nTry QM here: https://labs.ycombinator.com/qm/\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n\n00:00 - Intro\n00:16 - What’s changed in building at YC over the last 6 "
   },
   {
@@ -2918,7 +2930,7 @@
    "published": "2026-11-27T17:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=QSWCHXccCC4",
    "isShort": false,
-   "views": 287866,
+   "views": 293406,
    "description": "Join our free 4-week bootcamp to become AI job-ready in 2027:https://education.levelup-labs.ai/bootcamp\n\nKiriti has spent over a decade building AI systems, worked on Google's massive ads infrastructure, was a founding engineer at an AI startup acquired by NVIDIA, and most recently was part of OpenAI's Codex team. \n\nIn this conversation with Kiriti, we break down how to become an AI engineer in 20"
   },
   {
@@ -3026,7 +3038,7 @@
    "published": "2026-11-27T03:00:33+00:00",
    "url": "https://www.youtube.com/shorts/5cqh54tKw6Y",
    "isShort": true,
-   "views": 32092,
+   "views": 32140,
    "description": "Google researchers froze a Gemini model and let another AI rewrite the code around it.\nThe coding agent went from solving 5% of held-out tasks to 40%.\n\n#AIAgents #Gemini #ClaudeCode"
   },
   {
@@ -3182,7 +3194,7 @@
    "published": "2026-11-25T17:19:05+00:00",
    "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
    "isShort": true,
-   "views": 10847,
+   "views": 10878,
    "description": "Startup School is coming to the UK!\n\nHear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.\n\nAnd join the best builders and hackers from across Europe for a day of talks and sessions with YC partners in London on February 6.\n\nSpace is limited. Apply to attend at events.ycombinator.com/startup-school-europ"
   },
   {
@@ -3302,7 +3314,7 @@
    "published": "2026-11-24T15:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
    "isShort": false,
-   "views": 643057,
+   "views": 648935,
    "description": "On November 21, 2026, Boom Supersonic (YC W16) fired its prototype engine core for the first time. In this episode of Hard Tech, YC’s Jared Friedman goes inside Boom’s Colorado Superpower Superfactory with founder and CEO Blake Scholl to see how they are building a jet engine from scratch.\n\nThe company is developing a shared core for two products: Superpower, a natural-gas turbine for AI data cent"
   },
   {
@@ -3842,7 +3854,7 @@
    "published": "2026-11-19T19:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=3CxWXjuEtt4",
    "isShort": false,
-   "views": 168064,
+   "views": 173001,
    "description": "Join our free 4-week bootcamp to become AI job-ready in 2027:https://education.levelup-labs.ai/bootcamp\n\nWhat does it actually take to build a personal AI agent like ChatGPT Dots, Meta Muse, or Grokbot from scratch?\n\nIn this video, I break down the system design behind personal AI agents using a practical example called Fuse. \n\nWe'll explore the architecture, key components, and engineering decisi"
   },
   {
@@ -4190,7 +4202,7 @@
    "published": "2026-11-17T02:00:10+00:00",
    "url": "https://www.youtube.com/shorts/vFDFBmuYQF4",
    "isShort": true,
-   "views": 7032,
+   "views": 7075,
    "description": "Is Claude Opus nerfed? We analyze recent developer reports of degraded reasoning to determine if Anthropic actually changed the model.\n\nRecent community speculation suggests a potential decline in Claude reasoning capabilities before tool calls. We examine the evidence by comparing individual developer observations against broader dataset trends. This breakdown is for engineers who want to underst"
   },
   {
@@ -4370,7 +4382,7 @@
    "published": "2026-11-16T02:00:17+00:00",
    "url": "https://www.youtube.com/shorts/d4lU5dr5bF4",
    "isShort": true,
-   "views": 10819,
+   "views": 10834,
    "description": "Learn the technical difference between skills and sub-agents to improve your AI engineering architecture. Master how to structure your agents for better task execution.\n\nThis breakdown covers the distinction between skills and sub-agents, a common interview question for AI developers. We define these concepts across three levels, moving from basic definitions to advanced implementation strategies."
   },
   {
@@ -4442,7 +4454,7 @@
    "published": "2026-11-15T02:00:32+00:00",
    "url": "https://www.youtube.com/shorts/dT-AGx5tR04",
    "isShort": true,
-   "views": 7335,
+   "views": 7361,
    "description": "Do expert personas improve AI answers? Wharton researchers tested prompts like “You are a world-class expert” on six AI models using hard questions in physics, chemistry, engineering and law. Expert personas didn’t reliably improve accuracy, and on one benchmark, nine comparisons came out significantly worse.\n\nLow-knowledge personas like “toddler” lowered accuracy in four of six models. Given an u"
   },
   {
@@ -8176,54 +8188,6 @@
    "isShort": false,
    "views": 49454,
    "description": "Learn more about the Memory Wall here → https://ibm.biz/~NjOWdJHJy\n\nMore GPU compute doesn't always mean faster AI models.\n Kaoutar El Maghraoui explains the memory wall, arithmetic intensity, and why LLM inference can become memory-bound or compute-bound.Learn how memory bandwidth, batching, and the roofline model impact AI performance.\n\n00:00 Why Faster Chips Don’t Always Make AI Workloads Faste"
-  },
-  {
-   "id": "BxZ6DvJnQz8",
-   "channel": "Prompt Engineering",
-   "channelId": "UCDq7SjbgRKty5TgGafW8Clg",
-   "lang": "en",
-   "title": "DeepSeek V4.1 Flash 1017: A “Minor” Update?",
-   "published": "2026-10-17T19:16:30+00:00",
-   "url": "https://www.youtube.com/shorts/BxZ6DvJnQz8",
-   "isShort": true,
-   "views": 55731,
-   "description": "DeepSeek just released DeepSeek V4.1 Flash 1017. Its Hugging Face model card calls it a minor update, but it improved on all 11 benchmarks in DeepSeek’s own table, with Terminal-Bench 4.0 jumping from 31.2% to 42.3% five weeks after V4.1 Flash.\n\nOn DeepSeek’s DeepSWE v1.1 cost chart, it reaches 77.0% at about $0.20 per task, the highest score on that chart. On DeepSeek’s table, it’s comparable to "
-  },
-  {
-   "id": "aAs7XN_9q58",
-   "channel": "Nick Saraev",
-   "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
-   "lang": "en",
-   "title": "AI is literally a scam",
-   "published": "2026-10-17T14:55:39+00:00",
-   "url": "https://www.youtube.com/watch?v=aAs7XN_9q58",
-   "isShort": false,
-   "views": 68388,
-   "description": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about\n💎 Get all course resources 100% free: https://skool.com/maker-zero/about\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build "
-  },
-  {
-   "id": "X7oI4Umt3DU",
-   "channel": "Y Combinator",
-   "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
-   "lang": "en",
-   "title": "AI Safety Fact vs. Fiction | YC Paper Club",
-   "published": "2026-10-17T14:00:30+00:00",
-   "url": "https://www.youtube.com/watch?v=X7oI4Umt3DU",
-   "isShort": false,
-   "views": 38411,
-   "description": "This week’s Paper Club is all about AI safety - not the headlines, the science. AI safety has been a research field for decades, with its own conferences, methods, and a track record in systems like aircraft collision avoidance, where the standard is one catastrophic failure per billion flight hours.\n\nIn this episode we'll hear from Clark Barrett and Mykel Kochenderfer, Stanford professors and co-"
-  },
-  {
-   "id": "Pl_2TelxjdY",
-   "channel": "Prompt Engineering",
-   "channelId": "UCDq7SjbgRKty5TgGafW8Clg",
-   "lang": "en",
-   "title": "I Trained Qwen 4B With RL to Catch Qwen 27B",
-   "published": "2026-10-17T13:00:06+00:00",
-   "url": "https://www.youtube.com/watch?v=Pl_2TelxjdY",
-   "isShort": false,
-   "views": 51238,
-   "description": "Can RL Make a 4B Model Compete with 27B? My Open RL Environment Experiments (GRPO, LoRA, DGX)\n\nIn this video I test whether open-source RL environments can make a small model perform closer to a much larger one by training Qwen 3.5 4B (with a LoRA) against Kaggle-style “small data” RL tasks on two DGX Sparks and comparing to Qwen 27B on a held-out exam. I explain what RL environments are (sandbox,"
   }
  ]
 }
