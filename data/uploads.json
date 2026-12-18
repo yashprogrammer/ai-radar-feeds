@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T06:49:54+00:00",
+ "fetchedAt": "2026-12-18T05:59:00+00:00",
  "channels": [
   {
    "name": "Fireship",
@@ -138,13 +138,13 @@
  "status": [
   {
    "channel": "Fireship",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Prompt Engineering",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Aish Reganti",
@@ -153,23 +153,23 @@
   },
   {
    "channel": "ByteMonk",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Caleb Writes Code",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Cole Medin",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "AI Engineer",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "IBM Technology",
@@ -183,56 +183,272 @@
   },
   {
    "channel": "Nick Saraev",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Matthew Berman",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "AI Explained",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Sam Witteveen",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Theo - t3.gg",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Two Minute Papers",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Harkirat Singh",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "CodeWithHarry",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Codebasics",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Krish Naik",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   }
  ],
  "videos": [
+  {
+   "id": "KQxY_UnSdYw",
+   "channel": "Aish Reganti",
+   "channelId": "UCf9CdAgj8AHmpMwyoe67w7w",
+   "lang": "en",
+   "title": "Fastest Way To Learn Agentic AI System Design | 4-Week Free Bootcamp",
+   "published": "2026-12-18T04:30:11+00:00",
+   "url": "https://www.youtube.com/watch?v=KQxY_UnSdYw",
+   "isShort": false,
+   "views": 347,
+   "description": "Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp\n\nWith over a decade of experience building AI systems at AWS, OpenAI, and Google, we've put together a beginner-friendly bootcamp to help you understand how to design and build real-world AI applications.\n\nThe bootcamp starts on December 28, with new lectures every Monday and W"
+  },
+  {
+   "id": "eyyFQYk_mvA",
+   "channel": "Theo - t3.gg",
+   "channelId": "UCbRP3c757lWg9M-U7TyEkXA",
+   "lang": "en",
+   "title": "Neon Changed My Criteria for Frontier Models",
+   "published": "2026-12-18T01:00:31+00:00",
+   "url": "https://www.youtube.com/shorts/eyyFQYk_mvA",
+   "isShort": true,
+   "views": 4406,
+   "description": "Frontier models can no longer just be \"capable\" they have to be \"coherent\" now as well \n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\n#ai #programming #coding #neon"
+  },
+  {
+   "id": "pmh7KTQov_4",
+   "channel": "Matthew Berman",
+   "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+   "lang": "en",
+   "title": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
+   "published": "2026-12-17T19:38:53+00:00",
+   "url": "https://www.youtube.com/shorts/pmh7KTQov_4",
+   "isShort": true,
+   "views": 25106,
+   "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
+  },
+  {
+   "id": "7GZkLqD6qJg",
+   "channel": "AI Explained",
+   "channelId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+   "lang": "en",
+   "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "published": "2026-12-17T18:39:07+00:00",
+   "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+   "isShort": false,
+   "views": 106588,
+   "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating…\n\n80k Hours: https://www.youtube.com/@eightythousandhours\n\nExclusive Patreon Vids ($9!): "
+  },
+  {
+   "id": "ENfIOhcxbWg",
+   "channel": "AI Engineer",
+   "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+   "lang": "en",
+   "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+   "published": "2026-12-17T14:00:23+00:00",
+   "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+   "isShort": false,
+   "views": 6841,
+   "description": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and voice not"
+  },
+  {
+   "id": "vhDvDi0n1JM",
+   "channel": "Sam Witteveen",
+   "channelId": "UC55ODQSvARtgSyc8ThfiepQ",
+   "lang": "en",
+   "title": "Hydra Flash - Perplexity’s New Model & Agent Pattern",
+   "published": "2026-12-17T14:00:20+00:00",
+   "url": "https://www.youtube.com/watch?v=vhDvDi0n1JM",
+   "isShort": false,
+   "views": 15106,
+   "description": "Can four cheap AI agents beat one that thinks really hard? In this video, I look at Perplexity Hydra 1 Flash, a new open model trained to work as a team, and test it against a single Hydra agent, GLM-5.3-Flash and Qwen3.8-27B running locally.\n\nBlog: https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research\nPaper: https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf\nModel: https:/"
+  },
+  {
+   "id": "oOSVfJ3PUIs",
+   "channel": "Theo - t3.gg",
+   "channelId": "UCbRP3c757lWg9M-U7TyEkXA",
+   "lang": "en",
+   "title": "My New Favorite Skill Is Effortless",
+   "published": "2026-12-17T13:00:34+00:00",
+   "url": "https://www.youtube.com/watch?v=oOSVfJ3PUIs",
+   "isShort": false,
+   "views": 149418,
+   "description": "This time, my new favorite skill isn't just something that runs autonomously, it helps you get back into the loop so you can finish problems that you put off solving\n\nThank you Coderabbit for sponsoring! Check them out at: https://soydev.link/coderabbit\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4se"
+  },
+  {
+   "id": "-LHew3fMl70",
+   "channel": "Codebasics",
+   "channelId": "UCh9nVJoWXmFb7sLApWGcLPQ",
+   "lang": "en",
+   "title": "Why Twitter (X) matters in hiring now?",
+   "published": "2026-12-17T12:56:43+00:00",
+   "url": "https://www.youtube.com/shorts/-LHew3fMl70",
+   "isShort": true,
+   "views": 6611,
+   "description": "A hiring engineer said something worth hearing.\n\nTop people are actually paying attention there.\n\nBut only if you show real work.\n\nDo you have any to show?\n\nFollow us on Instagram :\nDhaval - https://www.instagram.com/dhavalcodebasics/\nCodebasics - https://www.instagram.com/codebasicshub\n\n#careeradvice #twitter #proofofwork #freshers #short #short"
+  },
+  {
+   "id": "cdDLWtGB16M",
+   "channel": "Codebasics",
+   "channelId": "UCh9nVJoWXmFb7sLApWGcLPQ",
+   "lang": "en",
+   "title": "AI Engineer Roadmap 2027: I Analysed 1,000+ Real Job Posts",
+   "published": "2026-12-17T12:24:14+00:00",
+   "url": "https://www.youtube.com/watch?v=cdDLWtGB16M",
+   "isShort": false,
+   "views": 28565,
+   "description": "Thanks to Wispr Flow for sponsoring this video.\nTry Wispr Flow: https://ref.wisprflow.ai/codebasics/nov-yt2\nPromo code: K7MP2XR9QL4T \n\nIn this AI Engineer Roadmap video, we will go over step by step skill learning along with free learning resources. As of publishing this video, roadmaps are kind of dead so we used this concept of mission map where you learn skills through concrete milestones of bu"
+  },
+  {
+   "id": "czFRwQSDkgw",
+   "channel": "IBM Technology",
+   "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+   "lang": "en",
+   "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+   "published": "2026-12-17T12:00:22+00:00",
+   "url": "https://www.youtube.com/watch?v=czFRwQSDkgw",
+   "isShort": false,
+   "views": 23151,
+   "description": "Learn more about AI Safety here → https://ibm.biz/~8l3Cr7Wqy\n\nDoes smarter AI necessarily mean a more dangerous future? Jeff Crume examines AI existential risk by separating intelligence from intent, capability from power, and catastrophic risk from extinction risk. Learn how AI alignment, cybersecurity, defense in depth, and governance can help manage advanced AI risks.\n\n00:00 – Question Whether "
+  },
+  {
+   "id": "OZnmYHJTfno",
+   "channel": "Krish Naik",
+   "channelId": "UCNU_lfiiWBdtULKOw6X0Dig",
+   "lang": "en",
+   "title": "AI Forward Deployed Engineer (AI FDE): The Hottest AI Career for 2027 | Role, Skills & Roadmap",
+   "published": "2026-12-17T11:28:32+00:00",
+   "url": "https://www.youtube.com/watch?v=OZnmYHJTfno",
+   "isShort": false,
+   "views": 39429,
+   "description": "AI Forward Deployed Engineers (AI FDEs) are one of the most interesting emerging career opportunities in artificial intelligence for 2027. Companies like OpenAI, Databricks and other AI organizations are actively hiring for forward deployed roles. But what exactly is this role? Is it an agentic AI engineer, a software developer, a solution architect, or a combination of all of them?\n\nIn this video"
+  },
+  {
+   "id": "IVfBkdpDCSQ",
+   "channel": "ByteMonk",
+   "channelId": "UCzCsyvyrq38R6TnztEzOmgg",
+   "lang": "en",
+   "title": "What’s Wrong With Azure? The Real Cause of Microsoft’s Global Outages",
+   "published": "2026-12-17T06:09:49+00:00",
+   "url": "https://www.youtube.com/watch?v=IVfBkdpDCSQ",
+   "isShort": false,
+   "views": 41082,
+   "description": "Check out Arcade Security here → https://arcade.dev.plug.dev/2e4fYfh\n\nA few weeks ago, Microsoft Outlook went down for almost a full day. Then this past weekend, a major Azure storage outage hit, and hours after recovery, another outage followed. IndiGo canceled nearly 300 flights and more than 51,000 passengers were affected. These were three very different engineering failures. So why did they s"
+  },
+  {
+   "id": "jSa7wTzZ1Pg",
+   "channel": "Theo - t3.gg",
+   "channelId": "UCbRP3c757lWg9M-U7TyEkXA",
+   "lang": "en",
+   "title": "Neon's Performance Fixes Are Insane",
+   "published": "2026-12-17T03:00:28+00:00",
+   "url": "https://www.youtube.com/shorts/jSa7wTzZ1Pg",
+   "isShort": true,
+   "views": 3895,
+   "description": "Yes Neon is still good and yes I'm still using it all the time. \n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\n#neon #google #programming"
+  },
+  {
+   "id": "PZLC3WKuvK8",
+   "channel": "Cole Medin",
+   "channelId": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "lang": "en",
+   "title": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
+   "published": "2026-12-17T01:00:10+00:00",
+   "url": "https://www.youtube.com/watch?v=PZLC3WKuvK8",
+   "isShort": false,
+   "views": 6569,
+   "description": "Get started with Eney: https://bit.ly/Eney_ColeMedin3\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nIf coding agents are so powerful, why is it still so hard to actually finish an application? You can spend a weekend building something you’re exc"
+  },
+  {
+   "id": "XB9zxKnciwA",
+   "channel": "Matthew Berman",
+   "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+   "lang": "en",
+   "title": "Why the IRS Paid Three Whistleblowers $300 Million",
+   "published": "2026-12-16T21:21:35+00:00",
+   "url": "https://www.youtube.com/shorts/XB9zxKnciwA",
+   "isShort": true,
+   "views": 12225,
+   "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
+  },
+  {
+   "id": "gDui2Yjezmo",
+   "channel": "Fireship",
+   "channelId": "UCsBjURrPoezykLs9EqgamOA",
+   "lang": "en",
+   "title": "Jensen's worst month just got even worse...",
+   "published": "2026-12-16T21:15:00+00:00",
+   "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+   "isShort": false,
+   "views": 1469677,
+   "description": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtoolsacademy.link/Fire\n\nDeepSeek just quietly shipped V4.1 Flash, the first model it admits was trained on Huawei's Ascend chips alongside Nvidia GPUs. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fir"
+  },
+  {
+   "id": "d9EXwn1Eshs",
+   "channel": "AI Engineer",
+   "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+   "lang": "en",
+   "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+   "published": "2026-12-16T20:00:29+00:00",
+   "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+   "isShort": false,
+   "views": 10347,
+   "description": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across repositori"
+  },
+  {
+   "id": "osv6ZWx_vd0",
+   "channel": "Prompt Engineering",
+   "channelId": "UCDq7SjbgRKty5TgGafW8Clg",
+   "lang": "en",
+   "title": "Gemini Titanium: Google's New Cybersecurity Model",
+   "published": "2026-12-16T17:56:44+00:00",
+   "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
+   "isShort": true,
+   "views": 154256,
+   "description": "Google announced Gemini Titanium, its cybersecurity model. It finds security holes in software, tests whether an attacker could use them, and writes the fix. This Short covers what it does, who can use it, and two early results: more than 100 zero-days in 48 hours, and a full break-in on a test app in 15 minutes.\n\nGoogle's post: https://blog.google/innovation-and-ai/models-and-research/gemini-mode"
+  },
   {
    "id": "Nw1gbMhA894",
    "channel": "IBM Technology",
@@ -242,8 +458,80 @@
    "published": "2026-12-16T17:00:27+00:00",
    "url": "https://www.youtube.com/shorts/Nw1gbMhA894",
    "isShort": true,
-   "views": 2004,
+   "views": 3100,
    "description": "AI is making phishing attacks harder to spot. Learn why humans remain the weakest link and how AI changes everything about cybersecurity threats.\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://www.ibm.com/forms/news-mkt-52954\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#AIPhishing #Cybersecurity #AIThreats #EnterpriseSecurit"
+  },
+  {
+   "id": "RsK_2eLVZH8",
+   "channel": "Matthew Berman",
+   "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+   "lang": "en",
+   "title": "Open Source AI Just Got Scary Good",
+   "published": "2026-12-16T15:46:13+00:00",
+   "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
+   "isShort": false,
+   "views": 192925,
+   "description": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com\n\nDeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchmarks, and show you what it costs to run. I’ll also show you where to download the model and how to pick a version that fits your hardware.\n\nDeepSeek V4.1 Flash "
+  },
+  {
+   "id": "iUk8zzzqHkU",
+   "channel": "Cole Medin",
+   "channelId": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "lang": "en",
+   "title": "You NEED to Stop Using One LLM for All Your AI Coding",
+   "published": "2026-12-16T14:56:28+00:00",
+   "url": "https://www.youtube.com/shorts/iUk8zzzqHkU",
+   "isShort": true,
+   "views": 1769,
+   "description": "You should never be using the same model for all of your AI coding anymore. In my testing, a big frontier model planning and reviewing with an open model like GLM writing the code came out about four times cheaper with basically the same results.\n\nTirion, a new free coding agent from Sonar, makes mixing models really easy. You can bring your own models from 31 providers (API keys, local models, or"
+  },
+  {
+   "id": "-bL153t2U1M",
+   "channel": "Prompt Engineering",
+   "channelId": "UCDq7SjbgRKty5TgGafW8Clg",
+   "lang": "en",
+   "title": "Build a Real-Time AI Avatar with Gemini 4 + LiveKit",
+   "published": "2026-12-16T14:15:10+00:00",
+   "url": "https://www.youtube.com/watch?v=-bL153t2U1M",
+   "isShort": false,
+   "views": 4981,
+   "description": "Build a real-time AI avatar that sees through your camera, talks back and copies your movements, using Gemini 4 Live and LiveKit. I show a live demo of Nova, then walk through the architecture, the tools that move the avatar, and how to deploy the agent.\n\nThanks to LiveKit for making this video possible: Sign up for LiveKit Cloud (free tier, no credit card): https://livek.it/lhm-prompt-engineering"
+  },
+  {
+   "id": "5jxA7FRxFso",
+   "channel": "AI Engineer",
+   "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+   "lang": "en",
+   "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+   "published": "2026-12-16T14:00:25+00:00",
+   "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+   "isShort": false,
+   "views": 7170,
+   "description": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend.\n\nSpeaker info:\n- https://ai.e"
+  },
+  {
+   "id": "B8VvqTBBnYE",
+   "channel": "Theo - t3.gg",
+   "channelId": "UCbRP3c757lWg9M-U7TyEkXA",
+   "lang": "en",
+   "title": "The Last Model Tier List of 2026 (I hope)",
+   "published": "2026-12-16T13:00:17+00:00",
+   "url": "https://www.youtube.com/watch?v=B8VvqTBBnYE",
+   "isShort": false,
+   "views": 217836,
+   "description": "It's December so it's time for another round of \"which model should you actually be using today\" so lets get into it, cause Astra 6.3 shook things up a bunch.\n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3  fo"
+  },
+  {
+   "id": "VSCq90fHqTw",
+   "channel": "Matthew Berman",
+   "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+   "lang": "en",
+   "title": "Why the Flamingo Disappears When You Pause This Video",
+   "published": "2026-12-16T12:06:53+00:00",
+   "url": "https://www.youtube.com/shorts/VSCq90fHqTw",
+   "isShort": true,
+   "views": 29568,
+   "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
    "id": "WsdgTvE8N4A",
@@ -254,7 +542,7 @@
    "published": "2026-12-16T10:26:22+00:00",
    "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
    "isShort": false,
-   "views": 11960,
+   "views": 344817,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https:/"
   },
   {
@@ -266,7 +554,7 @@
    "published": "2026-12-16T09:30:03+00:00",
    "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
    "isShort": false,
-   "views": 8783,
+   "views": 10560,
    "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~sehJ6ACpe\n\nWhy would an attacker go after your most secure system when your supplier is easier to reach?\n\nOn this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force, joins host Patrick Lucas Austin to look back at 2026 and ahead to 2027.\n\nFirst, Sophie revisits the trends th"
   },
   {
@@ -278,7 +566,7 @@
    "published": "2026-12-16T03:05:52+00:00",
    "url": "https://www.youtube.com/shorts/3RYwYFE9U_I",
    "isShort": true,
-   "views": 11007,
+   "views": 36283,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -290,7 +578,7 @@
    "published": "2026-12-15T22:23:26+00:00",
    "url": "https://www.youtube.com/watch?v=doT2Ngir3KA",
    "isShort": false,
-   "views": 3194,
+   "views": 6559,
    "description": "Evals are just unit tests for your agents. That's the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing.\n\n(Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every once and a while for a split second!)\n\nThe real signal is what happens in production, sometimes weeks "
   },
   {
@@ -302,7 +590,7 @@
    "published": "2026-12-15T22:13:03+00:00",
    "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
    "isShort": true,
-   "views": 13599,
+   "views": 15676,
    "description": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on the internet.\n\nPG on where great startup ideas come from:\n\n“Ideally, the way founders find ideas is the idea grows very organically out of their own experience, right? They're young. There's something they wish existed. They're good at making that kind of thing, so they ju"
   },
   {
@@ -314,7 +602,7 @@
    "published": "2026-12-15T20:16:51+00:00",
    "url": "https://www.youtube.com/shorts/vyXBWkpPApE",
    "isShort": true,
-   "views": 51015,
+   "views": 96740,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -326,7 +614,7 @@
    "published": "2026-12-15T20:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=bQp756z71R0",
    "isShort": false,
-   "views": 12816,
+   "views": 21084,
    "description": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human "
   },
   {
@@ -338,7 +626,7 @@
    "published": "2026-12-15T18:48:07+00:00",
    "url": "https://www.youtube.com/shorts/JdnGMEeDGjQ",
    "isShort": true,
-   "views": 3306,
+   "views": 5467,
    "description": "Try Grok Bot 👉 https://x.ai/bot?utm_source=youtube&utm_medium=short-form-video&utm_campaign=grok-bot&utm_content=matthew-berman-short-1\n\nI get to play with pretty much every AI tool that comes out, and Grok Bot is one of the few that’s made its way into my everyday life. I genuinely love this thing. At this point, my entire team uses it too.\n\nOne of my favorite things about Grok Bot is being able "
   },
   {
@@ -350,7 +638,7 @@
    "published": "2026-12-15T15:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
    "isShort": false,
-   "views": 17306,
+   "views": 20530,
    "description": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations in two weeks that would once have taken a team an entire quarter.\n\nIn this conversation from Startup School Taipei, co-founder Andy Fang joins Garry to talk about how DoorDash found an edge against Uber by focusing on su"
   },
   {
@@ -362,7 +650,7 @@
    "published": "2026-12-15T14:59:33+00:00",
    "url": "https://www.youtube.com/shorts/hPB0bepJ-pg",
    "isShort": true,
-   "views": 1356,
+   "views": 1560,
    "description": "Running my local agent crew on the ASUS ProArt P16, powered by NVIDIA RTX Spark. 176 GitHub issues in a day: about $6.60 through a cloud API vs about $0.24 in electricity.\n\nASUS ProArt P16: https://asus.click/h7607_cole_medin\nFull setup and results: https://github.com/coleam00/local-agent-crew\n\n#ad @ASUS sponsored this video and gifted me the laptop!"
   },
   {
@@ -374,7 +662,7 @@
    "published": "2026-12-15T14:15:29+00:00",
    "url": "https://www.youtube.com/shorts/wowLtZcHH3Y",
    "isShort": true,
-   "views": 3501,
+   "views": 5341,
    "description": "Check out the full video for a break down of this vs Nanbiege4.3-3B"
   },
   {
@@ -386,7 +674,7 @@
    "published": "2026-12-15T14:00:21+00:00",
    "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
    "isShort": false,
-   "views": 14947,
+   "views": 20071,
    "description": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project’s PR quality while redu"
   },
   {
@@ -398,7 +686,7 @@
    "published": "2026-12-15T13:00:38+00:00",
    "url": "https://www.youtube.com/shorts/F-gYdGez1_M",
    "isShort": true,
-   "views": 5335,
+   "views": 7167,
    "description": "Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏"
   },
   {
@@ -410,8 +698,8 @@
    "published": "2026-12-15T13:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=G-l9gNeaYY4",
    "isShort": false,
-   "views": 32257,
-   "description": "Checkout Wispr Flow - https://ref.wisprflow.ai/harkiratsingh/nov-yt\nLink to slides - https://ml.100xdevs.com/lab/\nIn this video, Harkirat will take you through how language models like GPT work under the hood. \n\nIt's a 2 hour deepdive into the concept, hopefully you learn something from it.\n\n\n\n🔗 𝗟𝗶𝗻𝗸𝘀:\nCohort → https://100xdevs.com\nTwitter → https://twitter.com/kirat_tw\nLinkedin → https://linkedin"
+   "views": 48881,
+   "description": "Checkout Wispr Flow - https://ref.wisprflow.ai/harkiratsingh/nov-yt\n\nUse Code: K7MP2XR9QL4T\n\nLink to slides - https://ml.100xdevs.com/lab/\n\n\n\nIn this video, Harkirat will take you through how language models like GPT work under the hood. \n\nIt's a 2 hour deepdive into the concept, hopefully you learn something from it.\n\n\n\n🔗 𝗟𝗶𝗻𝗸𝘀:\nCohort → https://100xdevs.com\nTwitter → https://twitter.com/kirat_tw"
   },
   {
    "id": "UJMrCTgJi0I",
@@ -422,7 +710,7 @@
    "published": "2026-12-15T13:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I",
    "isShort": false,
-   "views": 323879,
+   "views": 377840,
    "description": "OpenAI made Skydive, an ai tool that makes your mouse and keyboard useless... so I tried controlling my Mac by voice live on stream :D\n\nThanks to Parallel for Sponsoring! Check them out here: \nhttps://soydev.link/parallel\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai "
   },
   {
@@ -434,7 +722,7 @@
    "published": "2026-12-15T12:39:27+00:00",
    "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
    "isShort": false,
-   "views": 194111,
+   "views": 232354,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhtt"
   },
   {
@@ -446,7 +734,7 @@
    "published": "2026-12-15T12:00:27+00:00",
    "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
    "isShort": false,
-   "views": 30442,
+   "views": 33581,
    "description": "Learn more about AI Safety here → https://ibm.biz/~TpTWw2RuA\n\nWhat happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain.\n\n 00:00 – What Is AI Existential Risk?\n 00:54 – Risk 1: AI Misalignme"
   },
   {
@@ -458,7 +746,7 @@
    "published": "2026-12-15T12:00:11+00:00",
    "url": "https://www.youtube.com/shorts/-LI-gh0D6vI",
    "isShort": true,
-   "views": 16204,
+   "views": 18000,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -470,7 +758,7 @@
    "published": "2026-12-15T11:52:40+00:00",
    "url": "https://www.youtube.com/watch?v=Hk_b_OssJ2c",
    "isShort": false,
-   "views": 44970,
+   "views": 70242,
    "description": "Enroll Our Flag Ship AI system Design Bootcamp\n🔗 Explore the syllabus and enroll:\nhttps://www.krishnaik.in/liveclass2/Ai_System_Design_Infra?id=15\n📅 Starts: January 3, 2027\n⏳ Duration: 6.5 months\n🕗 Live classes: Saturdays and Sundays, 8 PM–11 PM IST\n\n📞 Krish Naik Academy – Incase of any queries call our counselling team \n +91 91115 33440\n +91 84848 37781"
   },
   {
@@ -482,7 +770,7 @@
    "published": "2026-12-15T06:37:02+00:00",
    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
    "isShort": false,
-   "views": 286459,
+   "views": 399879,
    "description": "Get 1,000 free credits from today’s sponsor, Firecrawl 👉 https://firecrawl.dev/ff\nThe code FORWARDFUTURE is applied automatically when you sign up through that link.\n\nxQc is building his own games with AI. He tells agents to “swarm,” builds a translator for his own prompts and even rolls across his bedroom floor to show the AI how his character should move. I break down what I’d borrow from him an"
   },
   {
@@ -494,7 +782,7 @@
    "published": "2026-12-15T05:15:42+00:00",
    "url": "https://www.youtube.com/shorts/U8knr3QNY94",
    "isShort": true,
-   "views": 12690,
+   "views": 18051,
    "description": "Google launched the new Gemini agent in the Gemini app, at no cost. It runs as one ongoing conversation in a new Agent tab, sends you a morning rundown from your inbox and calendar, runs errands across Gmail, Calendar and the web, and can call local businesses for you. Google says it asks for your approval before it sends a message or buys anything. It's rolling out first in the US, Canada, Austra"
   },
   {
@@ -506,7 +794,7 @@
    "published": "2026-12-15T01:28:20+00:00",
    "url": "https://www.youtube.com/watch?v=_kpG-y6DGWY",
    "isShort": false,
-   "views": 24276,
+   "views": 30898,
    "description": "Try PostHog: https://go.posthog.com/caleb\n\nvLLM is an inference engine that is commonly used for consumer GPUs and data center grade infrastructure. LLMs are getting more specialized and having a solid inference engine that can really take inference to the next level as token per second and token latency really matters. And this directly affects the bottom line for data centers and how fast tokens"
   },
   {
@@ -518,7 +806,7 @@
    "published": "2026-12-14T22:25:48+00:00",
    "url": "https://www.youtube.com/shorts/4Zr0Y6hK1TQ",
    "isShort": true,
-   "views": 13045,
+   "views": 21675,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -530,7 +818,7 @@
    "published": "2026-12-14T20:31:28+00:00",
    "url": "https://www.youtube.com/shorts/S4__F57bbEg",
    "isShort": true,
-   "views": 6347,
+   "views": 8489,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -542,7 +830,7 @@
    "published": "2026-12-14T20:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
    "isShort": false,
-   "views": 27512,
+   "views": 35567,
    "description": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then take"
   },
   {
@@ -554,7 +842,7 @@
    "published": "2026-12-14T17:44:23+00:00",
    "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
    "isShort": false,
-   "views": 1812294,
+   "views": 2261179,
    "description": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp\n\nOpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find out if it can really beat Claude and build the perfect 3D horse.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -566,7 +854,7 @@
    "published": "2026-12-14T16:22:13+00:00",
    "url": "https://www.youtube.com/shorts/O1itPiEfauQ",
    "isShort": true,
-   "views": 101943,
+   "views": 126438,
    "description": "DeepSeek released V4.1-Flash-1214, the first DeepSeek model trained for computer use. According to DeepSeek, it finishes coding tasks in about half the time by calling tools in parallel, and the weights are free on Hugging Face under the MIT license. All benchmark numbers are DeepSeek's own.\n\nDeepSeek's announcement: https://x.com/deepseek_ai/status/2132452693746864478\nModel card: https://huggingf"
   },
   {
@@ -578,7 +866,7 @@
    "published": "2026-12-14T15:42:33+00:00",
    "url": "https://www.youtube.com/shorts/X0dchaShHMQ",
    "isShort": true,
-   "views": 1723,
+   "views": 1919,
    "description": "I leaked an API key live on stream once. With Databricks Unity Gateway, your whole team runs their coding agents through one governed path, whether that's Claude Code, Codex, GitHub Copilot, ChatGPT, Cursor or Gemini, with no provider API key on anyone's laptop.\n\nTry Databricks Unity Gateway: https://share.influsoft.com/Cole.YT\n\nThanks to Databricks for sponsoring this! #ad @databricksinc #Databri"
   },
   {
@@ -590,7 +878,7 @@
    "published": "2026-12-14T14:15:09+00:00",
    "url": "https://www.youtube.com/watch?v=WlCz8NFnyM4",
    "isShort": false,
-   "views": 7572,
+   "views": 8820,
    "description": "AI evals explained from the ground up: how to know if your AI agent works before your users tell you. This video covers traces, error analysis, synthetic data, automated evals and LLM-as-a-judge, and how to check that you can trust the judge.\n\nThanks to Verity for sponsoring this video, its a pair programmer for coding agents from the team behind Codacy. Try Verity on the free plan: https://verity"
   },
   {
@@ -602,7 +890,7 @@
    "published": "2026-12-14T14:00:37+00:00",
    "url": "https://www.youtube.com/watch?v=Cnm1S_POLoI",
    "isShort": false,
-   "views": 17740,
+   "views": 20058,
    "description": "In this video, I compare two of the smaller smart models that are built for agentic use cases. Nanbeige4.3-3B & MiniCPM5-15B-A2.5B\n\nHF: https://huggingface.co/Nanbeige/Nanbeige4.3-3B\nHF: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B\n\nLooped Transformers\nDory video: https://www.youtube.com/watch?v=vSCYL8ySh9g\nSenseNova Loop-9B video: https://www.youtube.com/watch?v=UauJ9ELI0xQ\n\n2nd Channel:  ht"
   },
   {
@@ -614,7 +902,7 @@
    "published": "2026-12-14T14:00:26+00:00",
    "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
    "isShort": false,
-   "views": 9041,
+   "views": 10108,
    "description": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects"
   },
   {
@@ -638,7 +926,7 @@
    "published": "2026-12-14T12:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
    "isShort": false,
-   "views": 138207,
+   "views": 162381,
    "description": "Learn more about AI Agent Frameworks here → https://ibm.biz/~Xw201uJfA\n\nBig coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither.\n\n 00:00 – See Why Large Agentic Coding Tasks Break Down\n 00:29 – Compare BMAD vs. GSD for"
   },
   {
@@ -650,7 +938,7 @@
    "published": "2026-12-14T11:30:36+00:00",
    "url": "https://www.youtube.com/shorts/Jzd4hYDmH4U",
    "isShort": true,
-   "views": 4518,
+   "views": 5029,
    "description": ""
   },
   {
@@ -662,7 +950,7 @@
    "published": "2026-12-14T08:23:10+00:00",
    "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
    "isShort": false,
-   "views": 201576,
+   "views": 208947,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\nPushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM\n\n📝 The AlphaFold Kinome paper is available here:\nhttps://deepmind.google/blog/alphafold-kinome-ma"
   },
   {
@@ -674,7 +962,7 @@
    "published": "2026-12-13T20:26:40+00:00",
    "url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
    "isShort": false,
-   "views": 450797,
+   "views": 489014,
    "description": "Dario Amodei on 60 Minutes\nhttps://www.youtube.com/watch?v=V91ZRr9XsZ4\n\nDwarkesh Patel — Anthropic & OpenAI should release their secret internal models\nhttps://www.dwarkesh.com/p/no-internal-external-gap\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.ins"
   },
   {
@@ -686,7 +974,7 @@
    "published": "2026-12-13T20:00:15+00:00",
    "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
    "isShort": false,
-   "views": 18981,
+   "views": 19906,
    "description": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and sa"
   },
   {
@@ -698,7 +986,7 @@
    "published": "2026-12-13T18:36:32+00:00",
    "url": "https://www.youtube.com/shorts/l0fjieerBMM",
    "isShort": true,
-   "views": 7688,
+   "views": 8135,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -710,7 +998,7 @@
    "published": "2026-12-13T14:00:34+00:00",
    "url": "https://www.youtube.com/watch?v=63vIoQjWhtM",
    "isShort": false,
-   "views": 21756,
+   "views": 22699,
    "description": "In this video I look at Haru 122B the much bigger sibling of the 4B Duplex Voice model I recently looked at on the channel\n\nHaru-122B Launch Page: https://www.higurashi.ai/haru122b/\nHF: https://huggingface.co/higurashi-ai/\nGitHub: https://github.com/higurashi-ai/Haru\n\nHaru-4B Blog Post: https://blog.higurashi.ai/melte/haru4b/\n\nHaru-4B video: https://www.youtube.com/watch?v=rOOG2O3GrpE\n\n2nd Channel"
   },
   {
@@ -722,7 +1010,7 @@
    "published": "2026-12-13T14:00:29+00:00",
    "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
    "isShort": false,
-   "views": 12879,
+   "views": 13577,
    "description": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructur"
   },
   {
@@ -734,7 +1022,7 @@
    "published": "2026-12-13T12:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
    "isShort": false,
-   "views": 117915,
+   "views": 121584,
    "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o\n\nWhat if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails.\n\n 00:00 – What Is AI’s Dark Genie Problem?\n 00:49 – See How AI Agents Grant Y"
   },
   {
@@ -746,7 +1034,7 @@
    "published": "2026-12-12T20:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
    "isShort": false,
-   "views": 15793,
+   "views": 16839,
    "description": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, a"
   },
   {
@@ -758,7 +1046,7 @@
    "published": "2026-12-12T17:47:17+00:00",
    "url": "https://www.youtube.com/shorts/FojluAGKOqU",
    "isShort": true,
-   "views": 10524,
+   "views": 12008,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -766,11 +1054,11 @@
    "channel": "Nick Saraev",
    "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
    "lang": "en",
-   "title": "you need to check this out (3d world building with astra)",
+   "title": "GPT-6.3 Astra Should Have Been Called GPT-7",
    "published": "2026-12-12T16:58:38+00:00",
    "url": "https://www.youtube.com/watch?v=C0xtVzL2gpw",
    "isShort": false,
-   "views": 76008,
+   "views": 81034,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/gpt-6-3-2\n💎 Original tweet w game:https://x.com/Dimillian/status/2131676819099361417\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people buil"
   },
   {
@@ -782,7 +1070,7 @@
    "published": "2026-12-12T14:52:40+00:00",
    "url": "https://www.youtube.com/shorts/NoVkKb_01b0",
    "isShort": true,
-   "views": 259935,
+   "views": 299190,
    "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
   },
   {
@@ -794,7 +1082,7 @@
    "published": "2026-12-12T14:00:33+00:00",
    "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
    "isShort": false,
-   "views": 15758,
+   "views": 16582,
    "description": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis i"
   },
   {
@@ -806,7 +1094,7 @@
    "published": "2026-12-12T11:56:05+00:00",
    "url": "https://www.youtube.com/watch?v=RfoCuO3-wlM",
    "isShort": false,
-   "views": 704082,
+   "views": 777458,
    "description": "DSA or AI: what should you actually focus on in 2027? In this video I talk about the two extremes most students fall into, the two very different paths tech hiring is taking (big product companies vs AI-first startups), why DSA still matters in the AI era, what \"learning AI\" really means, and exactly how to split your time based on your year in college or your experience.\n\nTry Wispr Flow: https://"
   },
   {
@@ -818,7 +1106,7 @@
    "published": "2026-12-12T03:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=jskJNnvoRfk",
    "isShort": false,
-   "views": 17705,
+   "views": 18413,
    "description": "Data compression reduces file size by representing information more efficiently. Learn how a 10MB file becomes a 2MB zip file.\n\nThis video breaks down the technical logic behind file size reduction. We examine how algorithms analyze and store data for formats like TXT and JPEG, showing how redundancy is stripped away while maintaining content integrity. Understanding these principles helps enginee"
   },
   {
@@ -854,7 +1142,7 @@
    "published": "2026-12-11T20:16:32+00:00",
    "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA",
    "isShort": false,
-   "views": 226894,
+   "views": 231389,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about\n💎 Get all course resources 100% free: https://skool.com/maker-zero/about\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build "
   },
   {
@@ -866,7 +1154,7 @@
    "published": "2026-12-11T20:00:09+00:00",
    "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
    "isShort": false,
-   "views": 46922,
+   "views": 50374,
    "description": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis on solving th"
   },
   {
@@ -878,7 +1166,7 @@
    "published": "2026-12-11T19:47:35+00:00",
    "url": "https://www.youtube.com/watch?v=80R4SksuKzg",
    "isShort": false,
-   "views": 71974,
+   "views": 76932,
    "description": "code github: https://github.com/mayank953/multi-agent-harness\n\n🎓 Learn with Krish Naik Academy’s Complete AI System Design and Infrastructure Bootcamp.\n\n🔗 Explore the course, detailed syllabus, and enrollment:\nhttps://www.krishnaik.in/liveclass2/Ai_System_Design_Infra?id=15\n\n🛠️ The bootcamp focuses on building real-world projects while understanding two connected layers:\n\n🔹 Application infrastruct"
   },
   {
@@ -890,7 +1178,7 @@
    "published": "2026-12-11T19:21:30+00:00",
    "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE",
    "isShort": false,
-   "views": 429320,
+   "views": 435816,
    "description": "GPT 6.3.is actually insane, my god, they should have just called this GPT-7 instead. And I can't believe I'm saying it but OpenAI is back.\n\nThanks to WorkOS for sponsoring! Check them out here: https://soydev.link/workos\n\nCheck out my chaotic creations (like slopwater aka moonfall aka fishslop) at https://games.tslop.org/\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nC"
   },
   {
@@ -902,7 +1190,7 @@
    "published": "2026-12-11T19:00:07+00:00",
    "url": "https://www.youtube.com/watch?v=TNUPV_hMCo0",
    "isShort": false,
-   "views": 19758,
+   "views": 21224,
    "description": "Get started with Claude Code on the Max plan:\nhttps://clau.de/ColeMedin\n\nI built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I've shared a lot of ideas for building one, but I've never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new pie"
   },
   {
@@ -914,7 +1202,7 @@
    "published": "2026-12-11T18:08:20+00:00",
    "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
    "isShort": false,
-   "views": 1638151,
+   "views": 1674172,
    "description": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur\n\nA rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, and six days later HCP Terraform is still offline with no word on when it's coming back... Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev"
   },
   {
@@ -926,7 +1214,7 @@
    "published": "2026-12-11T17:55:42+00:00",
    "url": "https://www.youtube.com/watch?v=8ng0vpfJ1YU",
    "isShort": false,
-   "views": 40679,
+   "views": 42051,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/people-using-nano\n💎 Get all course resources 100% free: https://go.nicksaraev.com/people-using-nano-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain E"
   },
   {
@@ -950,7 +1238,7 @@
    "published": "2026-12-11T17:16:51+00:00",
    "url": "https://www.youtube.com/shorts/_3gYwLZ-9Ms",
    "isShort": true,
-   "views": 5037,
+   "views": 5280,
    "description": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck.\n\nAviern (F26) is building unmanned cargo planes to fly freight to those smaller airports, and to resupply the military where sending a crew is too costly or too risky.\n\nThey designed, built and flew their first self-flying prototype in under two month"
   },
   {
@@ -962,7 +1250,7 @@
    "published": "2026-12-11T14:15:13+00:00",
    "url": "https://www.youtube.com/watch?v=DaKNvTaKo6U",
    "isShort": false,
-   "views": 17287,
+   "views": 17865,
    "description": "Can a coding agent review its own work? I tested Google's open-source Elephant-Goldfish Model (EGM) in Antigravity to compare a same-chat self-review with a fresh reviewer that has no memory of the conversation. One long session, the elephant, plans a feature with you and writes a design document. Fresh sessions, the goldfish, review that document against your code.\n\nIn this video, you'll learn wh"
   },
   {
@@ -974,7 +1262,7 @@
    "published": "2026-12-11T14:08:11+00:00",
    "url": "https://www.youtube.com/shorts/CEFjDnRN3cM",
    "isShort": true,
-   "views": 20165,
+   "views": 22096,
    "description": "Attackers already have AI. Most defence systems don't.\n\nThat gap is turning cyber security into one of the fastest growing roles in tech.\n\nBut the old version of this job won't cut it anymore.\n\nFollow us on Instagram :\nDhaval - https://www.instagram.com/dhavalcodebasics/\nCodebasics - https://www.instagram.com/codebasicshub\n\n#cybersecurity #aicareers #techcareers #short"
   },
   {
@@ -986,7 +1274,7 @@
    "published": "2026-12-11T14:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
    "isShort": false,
-   "views": 17009,
+   "views": 17812,
    "description": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping "
   },
   {
@@ -998,7 +1286,7 @@
    "published": "2026-12-11T09:30:11+00:00",
    "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
    "isShort": false,
-   "views": 14773,
+   "views": 14981,
    "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~8QgfmO94f\n\nWhat would it take to slow down AI development?\n\nThis week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's mathematical capabilities renew calls to slow down AI development. The panel weighs what the industry stands t"
   },
   {
@@ -1010,7 +1298,7 @@
    "published": "2026-12-11T07:30:30+00:00",
    "url": "https://www.youtube.com/shorts/YPiEuhTc6R8",
    "isShort": true,
-   "views": 7532,
+   "views": 7638,
    "description": "Learn how interviewers catch fake AI resumes by testing your technical depth on multi-agent systems and prompt caching.\n\nMany candidates claim to build complex AI agents to reduce metrics by 200%, but they often crumble when asked about the engineering reality. This video shows you why hiring managers are moving past surface-level project descriptions to verify if you actually understand prompt ca"
   },
   {
@@ -1034,7 +1322,7 @@
    "published": "2026-12-10T20:00:36+00:00",
    "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
    "isShort": false,
-   "views": 22614,
+   "views": 23160,
    "description": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an agent.\n\nSpeak"
   },
   {
@@ -1046,7 +1334,7 @@
    "published": "2026-12-10T18:59:56+00:00",
    "url": "https://www.youtube.com/shorts/bG1TTvhfSkE",
    "isShort": true,
-   "views": 6870,
+   "views": 7073,
    "description": "Building basic AI projects is why your resume is getting skipped. Learn how to move beyond simple prototypes to land jobs.\n\nMost developers can spin up a customer support agent in twenty minutes using tools like Codex. While speed is useful, hiring managers are looking for engineers who build with intention. If your portfolio lacks depth, you will struggle to differentiate yourself in a crowded ma"
   },
   {
@@ -1058,7 +1346,7 @@
    "published": "2026-12-10T18:00:15+00:00",
    "url": "https://www.youtube.com/watch?v=OqS8-u-cJ1I",
    "isShort": false,
-   "views": 44370,
+   "views": 46106,
    "description": "Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp\n\nProjects, datasets, tool stacks, and the prompt from the video: https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/youtube/ai-engineer-projects.md\n\nI've interviewed over 300 AI engineers during my time as a tech lead at AWS and while building my own startup. "
   },
   {
@@ -1070,7 +1358,7 @@
    "published": "2026-12-10T17:30:39+00:00",
    "url": "https://www.youtube.com/watch?v=2cVnzx6ztJo",
    "isShort": false,
-   "views": 243299,
+   "views": 246537,
    "description": "Google came out and announced that they're allowing other services to connect and use their Gemini subs in eligible third-party coding tools and agents...kinda? \n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 "
   },
   {
@@ -1082,7 +1370,7 @@
    "published": "2026-12-10T17:00:11+00:00",
    "url": "https://www.youtube.com/shorts/C2cUt8y7uo4",
    "isShort": true,
-   "views": 18497,
+   "views": 18614,
    "description": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. 🔐\n\nSecurity news moves fast. Sign up for a monthly newsletter for security updates from IBM → https://www.ibm.com/forms/news-mkt-52954\n\nAI was used in the creation of the transcript and metadata for this video.\n#SecureCoding #CyberSecurity #DevSecOps #"
   },
   {
@@ -1094,7 +1382,7 @@
    "published": "2026-12-10T14:12:13+00:00",
    "url": "https://www.youtube.com/watch?v=8XGcjk6BHqQ",
    "isShort": false,
-   "views": 85060,
+   "views": 100211,
    "description": "🚀 Why is AI System Design a must-learn skill in 2027?\n\nBuilding an AI chatbot or agent is only the beginning. Taking it into production means handling real users, controlling costs, protecting data, managing failures, and keeping the application responsive.\n\nIn this video, I explain why AI System Design matters through simple examples—from traffic spikes and incorrect answers to agent permissions,"
   },
   {
@@ -1106,7 +1394,7 @@
    "published": "2026-12-10T14:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
    "isShort": false,
-   "views": 56388,
+   "views": 59543,
    "description": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incid"
   },
   {
@@ -1118,7 +1406,7 @@
    "published": "2026-12-10T13:26:38+00:00",
    "url": "https://www.youtube.com/watch?v=T5bkXntVTsE",
    "isShort": false,
-   "views": 53961,
+   "views": 56516,
    "description": "Get $1,000 in free Tiger Data credits for 30 days (no credit card required): https://fandf.co/48PP7d6\n\nExplore the hands-on workshops: https://github.com/timescale/TigerData-Workshops\nThank you Tiger Data for sponsoring this video.\n\nCheckout AI Trading arena: https://arena.100xdevs.com\n\nIn this video, we build an AI Trading Arena on Solana where all three models independently analyze the market, m"
   },
   {
@@ -1130,7 +1418,7 @@
    "published": "2026-12-10T12:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
    "isShort": false,
-   "views": 17945,
+   "views": 18168,
    "description": "Learn more about What is AgentOps here → https://ibm.biz/~meTcFaOYo\n\nAI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability. Learn how production agentic AI handles partial failures, shared resources, and human-in-the-loop"
   },
   {
@@ -1142,7 +1430,7 @@
    "published": "2026-12-10T09:22:15+00:00",
    "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
    "isShort": false,
-   "views": 331568,
+   "views": 335621,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: "
   },
   {
@@ -1154,7 +1442,7 @@
    "published": "2026-12-10T07:40:07+00:00",
    "url": "https://www.youtube.com/shorts/UzQkl_miHsQ",
    "isShort": true,
-   "views": 5950,
+   "views": 6032,
    "description": ""
   },
   {
@@ -1178,7 +1466,7 @@
    "published": "2026-12-10T01:00:06+00:00",
    "url": "https://www.youtube.com/watch?v=pswPMk4qqr4",
    "isShort": false,
-   "views": 18252,
+   "views": 18539,
    "description": "Anthropic plants fake keys to catch its own AI agents, and it's one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A honeytoken stops your agent the moment it touches a fake key, no matter how it got there!\n\nI'll also show you the hook and h"
   },
   {
@@ -1190,7 +1478,7 @@
    "published": "2026-12-09T22:22:11+00:00",
    "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
    "isShort": false,
-   "views": 1312423,
+   "views": 1338114,
    "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2\n\nAnthropic mathematician Levent Alpoge says he and Claude just solved eight more famous math problems, including the abc conjecture and the Skolem problem. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https"
   },
   {
@@ -1202,7 +1490,7 @@
    "published": "2026-12-09T21:49:12+00:00",
    "url": "https://www.youtube.com/watch?v=-CpzxgwgSQg",
    "isShort": false,
-   "views": 109530,
+   "views": 120984,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/worlds-shortest-course\n💎 Get all course resources 100% free: https://go.nicksaraev.com/worlds-shortest-course-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\n"
   },
   {
@@ -1214,7 +1502,7 @@
    "published": "2026-12-09T21:43:36+00:00",
    "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
    "isShort": true,
-   "views": 220219,
+   "views": 233160,
    "description": "Google expanded the Gemini agent to every business and added minis: specialized agents you build alongside it, either personal (they only see what you give them) or team (their own email address, zero access until you share, and they wait for your approval before anything sensitive goes out).\n\nGoogle Cloud blog, \"Scaling the Gemini agent for every business\": https://g.dev/ai/gemini-for-business\n\nT"
   },
   {
@@ -1226,7 +1514,7 @@
    "published": "2026-12-09T20:10:09+00:00",
    "url": "https://www.youtube.com/shorts/CnSzzQmwUTA",
    "isShort": true,
-   "views": 47356,
+   "views": 48832,
    "description": ""
   },
   {
@@ -1274,7 +1562,7 @@
    "published": "2026-12-09T13:00:35+00:00",
    "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
    "isShort": false,
-   "views": 368978,
+   "views": 371085,
    "description": "Gemini 4 Neon has been INSANELY good and contributed to a bunch of T3 Code improvements and I can't wait to talk to you through what it's been doing for me lately\n\nThank you Coderabbit for sponsoring! Check them out at: https://soydev.link/coderabbit\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3"
   },
   {
@@ -1286,7 +1574,7 @@
    "published": "2026-12-09T09:30:15+00:00",
    "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
    "isShort": false,
-   "views": 16804,
+   "views": 16948,
    "description": "Visit Security Intelligence podcast page to get more security content  → https://ibm.biz/~GXzfIqeHR\n\nIf your post-quantum migration plan targets 2030, it may be time to move the date up.\n\nThis week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. Then J.R. Rao sits down with Patrick for a one"
   },
   {
@@ -1298,7 +1586,7 @@
    "published": "2026-12-09T04:40:26+00:00",
    "url": "https://www.youtube.com/shorts/rNPwgyskEzk",
    "isShort": true,
-   "views": 11469,
+   "views": 11663,
    "description": "Try Nano Banana 3\nhttps://gemini.google.com/app"
   },
   {
@@ -1322,7 +1610,7 @@
    "published": "2026-12-09T02:03:27+00:00",
    "url": "https://www.youtube.com/watch?v=rUmQxcWlpBk",
    "isShort": false,
-   "views": 22162,
+   "views": 22404,
    "description": "Micro Center is THE Ai Destination: https://micro.center/7464ee\nCheck out Micro Center's Ubiquiti Selection: https://micro.center/b87e35\nShop Micro Center's Holiday Savings: https://micro.center/fdb45e\nVisit Micro Center News: https://micro.center/ff266a\n\nAI continues to advance mathematical research, and it is challenging the computational assumptions behind modern cryptography. RSA-2048, ellipti"
   },
   {
@@ -1334,7 +1622,7 @@
    "published": "2026-12-08T23:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
    "isShort": false,
-   "views": 27049,
+   "views": 27428,
    "description": "Ollama (YC W21) lets developers run open-source AI models on their own laptops with one command.\n\n10 million developers and 180,000 GitHub stars later, the team is still just 16 people.\n\nAt Startup School Taipei, co-founder Michael Chiang sits down with YC Managing Partner Diana Hu to talk about the two-year search that eventually led to Ollama and what it looks like to build a company this lean. "
   },
   {
@@ -1346,7 +1634,7 @@
    "published": "2026-12-08T20:31:19+00:00",
    "url": "https://www.youtube.com/watch?v=FGSx2D_kigk",
    "isShort": false,
-   "views": 448097,
+   "views": 482991,
    "description": "Get Hostinger VPS here: https://www.hostg.xyz/SHKUf - Use coupon code CODEWITHHARRY for an extra 10% OFF on 12-month & longer plans! (valid for new Hostinger customers / first purchase only).\n\nIn this video, learn how to edit videos end-to-end using AI (Google Antigravity) — from automatic cuts, B-roll, motion graphics, sound effects, and burned captions to generating an editable Premiere Pro time"
   },
   {
@@ -1370,7 +1658,7 @@
    "published": "2026-12-08T17:10:02+00:00",
    "url": "https://www.youtube.com/shorts/R8wQNWGAOM0",
    "isShort": true,
-   "views": 262219,
+   "views": 263268,
    "description": "Nano Banana 3 is Google's new image model. Besides making and editing images, it can split a flat photo into layers, edit one masked object, keep reflections and lighting consistent, and retype text that bends with the surface. All demo clips are Google's, and some images in the opening are from my own early-access tests.\n\nNanoBanana: https://blog.google/innovation-and-ai/models-and-research/gemin"
   },
   {
@@ -1394,7 +1682,7 @@
    "published": "2026-12-08T15:45:47+00:00",
    "url": "https://www.youtube.com/watch?v=7lCL2P8krEc",
    "isShort": false,
-   "views": 29007,
+   "views": 31350,
    "description": "In this video I explain AI Inference Engineering: the discipline of running trained models efficiently in production, with low latency, high throughput and good GPU utilization. We follow a request from the API gateway to the final streamed token, covering:\n\n- Training vs inference, and why a 70B model needs ~140 GB of memory just for its weights\n- The journey of an API call: API gateway, routing,"
   },
   {
@@ -1406,7 +1694,7 @@
    "published": "2026-12-08T15:12:35+00:00",
    "url": "https://www.youtube.com/shorts/a22dDbd4__g",
    "isShort": true,
-   "views": 2680,
+   "views": 2690,
    "description": "The best candidates for technical roles often stand out during an interview by sharing unique, memorable learning experiences.\n\nMost interviewers look for more than just textbook answers. This discussion focuses on why specific, non-traditional insights from your past projects or product development cycles leave a lasting impression. When you demonstrate how you synthesized unique information, you"
   },
   {
@@ -1418,7 +1706,7 @@
    "published": "2026-12-08T14:23:44+00:00",
    "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
    "isShort": false,
-   "views": 396515,
+   "views": 399028,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witcheer/status/2128798970592030934\nhttps://x.com/analogalok/status/2128823743585902893\nhttps://x.com/loktar00/status/2128699741164777781\nhttps://x.com/loktar00/status"
   },
   {
@@ -1442,7 +1730,7 @@
    "published": "2026-12-08T14:00:11+00:00",
    "url": "https://www.youtube.com/watch?v=X7_rbPb0Zpg",
    "isShort": false,
-   "views": 72423,
+   "views": 73432,
    "description": "Google Research’s sleep framework gives a language model a sleep phase: it consolidates what it learned into long-term weights, then “dreams” to practise on examples it writes itself. This video explains how the method from the paper “Language Models Need Sleep” works (memory consolidation, knowledge seeding with distillation, dreaming), what the results show on new facts, new languages, long cont"
   },
   {
@@ -1454,7 +1742,7 @@
    "published": "2026-12-08T14:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
    "isShort": false,
-   "views": 85444,
+   "views": 87248,
    "description": "IBM just released two new Granite Docling models (2B and 500M) that turn a page image into a structured document. In the video I look at what’s new, then test both against the old Granite Docling on equations, handwriting, pictures and my own 110-page benchmark, to see whether the small one is good enough for your RAG pipeline.\n\nGranite Docling V2 2B: https://huggingface.co/ibm-granite/granite-doc"
   },
   {
@@ -1466,7 +1754,7 @@
    "published": "2026-12-08T12:41:27+00:00",
    "url": "https://www.youtube.com/watch?v=2BkUARkg85Q",
    "isShort": false,
-   "views": 23375,
+   "views": 24939,
    "description": "This is a full Databricks lakebase and lakehouse tutorial. You will build a system (end to end data engineering project) that catches financial frauds before the money moves, using Databricks Lakebase, Lakehouse, MLFlow and Classical ML models.\n\nTry Lakebase on Databricks Free Edition: https://bit.ly/4nK0NTN\n\nYou will build an end-to-end project for an imaginary payments company, AtliqPay. It cove"
   },
   {
@@ -1490,7 +1778,7 @@
    "published": "2026-12-08T12:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
    "isShort": false,
-   "views": 36638,
+   "views": 36758,
    "description": "Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj\n\nFive AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us less capable. Graeme Noseworthy decides who made the stronger case.\n\n 00:00 – Enter the Pick a Side AI Debate\n 00:2"
   },
   {
@@ -1502,7 +1790,7 @@
    "published": "2026-12-08T09:35:01+00:00",
    "url": "https://www.youtube.com/watch?v=z2m8RI1upl4",
    "isShort": false,
-   "views": 217923,
+   "views": 218635,
    "description": "Gpt 6.2 Sol and Astra are over engineering tasks so severely, I need to crash out about it\n\nThanks to WorkOS for sponsoring! Check them out here: https://soydev.link/workos\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding"
   },
   {
@@ -1514,7 +1802,7 @@
    "published": "2026-12-08T02:09:32+00:00",
    "url": "https://www.youtube.com/shorts/wWvvTEZN1SU",
    "isShort": true,
-   "views": 8174,
+   "views": 8236,
    "description": ""
   },
   {
@@ -1526,7 +1814,7 @@
    "published": "2026-12-07T23:43:04+00:00",
    "url": "https://www.youtube.com/watch?v=-K91f75tYjU",
    "isShort": false,
-   "views": 25084,
+   "views": 25423,
    "description": "With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Sonar's Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of "
   },
   {
@@ -1538,7 +1826,7 @@
    "published": "2026-12-07T20:21:17+00:00",
    "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
    "isShort": false,
-   "views": 1203588,
+   "views": 1217925,
    "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -1562,7 +1850,7 @@
    "published": "2026-12-07T18:56:55+00:00",
    "url": "https://www.youtube.com/shorts/IK9YQrcP9K8",
    "isShort": true,
-   "views": 4295,
+   "views": 4345,
    "description": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part.\n\nAfter separating from the rocket, a satellite has to stabilize itself with no contact from the ground. Hours later, the team made a connection. About 13 days after that, they turned on the payload and waited for the first signal to come down.\n\nA few weeks later, they did what they describe as a first: connec"
   },
   {
@@ -1586,7 +1874,7 @@
    "published": "2026-12-07T15:40:40+00:00",
    "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
    "isShort": false,
-   "views": 141441,
+   "views": 143665,
    "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in"
   },
   {
@@ -1598,7 +1886,7 @@
    "published": "2026-12-07T15:30:19+00:00",
    "url": "https://www.youtube.com/watch?v=V8N_AJjWp94",
    "isShort": false,
-   "views": 31522,
+   "views": 32498,
    "description": "Amazon Ergo is a massive new AI coding model with extreme hardware requirements. We analyze the technical specs and deployment costs.\n\nThe smallest version of Ergo requires a 626GB download and a terabyte of GPU memory, making it a significant challenge for local infrastructure. This video breaks down the routing architecture via Amazon EC2 and the practical implementation of prefill with KV cache"
   },
   {
@@ -1610,7 +1898,7 @@
    "published": "2026-12-07T15:28:22+00:00",
    "url": "https://www.youtube.com/shorts/FKqQxbYWzMw",
    "isShort": true,
-   "views": 4989,
+   "views": 5005,
    "description": "OpenAI hires using system design over traditional coding rounds. Learn how this shift impacts your interview preparation strategy.\n\nTop tech companies are moving away from standard algorithmic puzzles to evaluate engineers on scalability and problem-solving. This approach tests your ability to identify system loopholes and handle complex architecture, even for early-career roles. Understanding the"
   },
   {
@@ -1622,7 +1910,7 @@
    "published": "2026-12-07T15:00:29+00:00",
    "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
    "isShort": false,
-   "views": 153724,
+   "views": 157210,
    "description": "This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down. We’re now in another wave, so for our first Paper Club in Cambridge we brought together four speakers from academia and industry to sort out what’s different this time. We cover using online exploration to build robot agents, a year’s worth"
   },
   {
@@ -1634,7 +1922,7 @@
    "published": "2026-12-07T14:00:30+00:00",
    "url": "https://www.youtube.com/watch?v=aMRrKa24V84",
    "isShort": false,
-   "views": 12269,
+   "views": 12478,
    "description": "Thanks to Port for making this video possible. Get up to 5 seats: https://portio.digital/4exYMIr \nPort's software factory map, for choosing your stack: https://www.port.io/blog/how-to-choose-your-software-factory-stack\n\nHuman-in-the-loop approval doesn't keep AI coding agents safe anymore. In Anthropic's auto mode study, people approving commands by hand caught only about 14% of the dangerous ones"
   },
   {
@@ -1658,7 +1946,7 @@
    "published": "2026-12-07T13:45:36+00:00",
    "url": "https://www.youtube.com/watch?v=-nw0zXxzdNM",
    "isShort": false,
-   "views": 89336,
+   "views": 92101,
    "description": "Checkout: https://www.hostinger.com/harkirat\nUse code HARKIRAT for 10% off on 12-month and longer plans.\n\nhttps://100xdevs.com is the only OFFICIAL website to purchase our cohorts.\n\nAs coding gets easier, engineers have two paths left: go deep into research, or become a builder who can design, ship AND sell a product. In this video I take the builder's path. I build an AI mock interviewer from scr"
   },
   {
@@ -1670,7 +1958,7 @@
    "published": "2026-12-07T13:11:49+00:00",
    "url": "https://www.youtube.com/shorts/mcS0smQHxww",
    "isShort": true,
-   "views": 606026,
+   "views": 650580,
    "description": "Planning a big loan? Pause for a minute.\n \nHiring managers and C-level leaders are being told from the top to cut staff by 20 to 30%.\n \nAI is getting smarter, so some roles may not be needed anymore.\n \nSkip the big EMI for now and build your savings.\n \nWould you pause a big loan right now?\n \nFollow us on Instagram :\nDhaval - https://www.instagram.com/dhavalcodebasics/\nCodebasics - https://www.inst"
   },
   {
@@ -1694,7 +1982,7 @@
    "published": "2026-12-07T12:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
    "isShort": false,
-   "views": 44539,
+   "views": 45143,
    "description": "Learn more about DevSecOps here → https://ibm.biz/~t6n4TVHxn\n\nSecure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond generated code.\n\n 00:00 – See How AI Agents Expand Software Security Risk\n 01:18 – Understand DevSecOps "
   },
   {
@@ -1754,7 +2042,7 @@
    "published": "2026-12-06T14:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=Fz2aDazr-B4",
    "isShort": false,
-   "views": 214368,
+   "views": 221485,
    "description": "Baidu’s Unlimited SVG turns images into editable SVG code. An OCR model built on DeepSeek OCR, tested on CAD drawings, floor plans and photos.\n\nUnlimited SVG (Hugging Face): https://huggingface.co/baidu/Unlimited-SVG\nCode (GitHub): https://github.com/baidu/Unlimited-SVG\nBlog: https://unlimited-svg.github.io/\nCase gallery: https://unlimited-svg.github.io/case/\nDemo (HF Space): https://huggingface.c"
   },
   {
@@ -1766,7 +2054,7 @@
    "published": "2026-12-06T14:00:03+00:00",
    "url": "https://www.youtube.com/shorts/8aKXSTiqVoM",
    "isShort": true,
-   "views": 5240,
+   "views": 5255,
    "description": "Stop worrying about advanced math for your next AI engineering role. Focus on the application layer to build real-world systems.\n\nMost hiring managers at top tech companies are looking for engineers who can deploy models, not researchers who can build them from scratch. I break down why 95 percent of AI engineering jobs prioritize practical implementation over deep theoretical knowledge of the mod"
   },
   {
@@ -1778,7 +2066,7 @@
    "published": "2026-12-06T12:00:05+00:00",
    "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
    "isShort": false,
-   "views": 122229,
+   "views": 122863,
    "description": "Learn more about AI Agents here → https://ibm.biz/~USAQPeWkM\n\nOne LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability.\n\n 00:00 – See Why One LLM Isn't Enough for AI Agents\n 00:43 – Unders"
   },
   {
@@ -1790,7 +2078,7 @@
    "published": "2026-12-06T08:11:07+00:00",
    "url": "https://www.youtube.com/shorts/UT_Isi9SWA8",
    "isShort": true,
-   "views": 10632,
+   "views": 11040,
    "description": "Agent Substrate is an open-source runtime for hosting AI agents on Kubernetes, donated by Google to the CNCF. This Short explains the problem it solves (agents sit idle most of the time but still hold memory and files), how it snapshots idle agents and restores them onto a small pool of warm workers, and the one catch to know about.\n\nThis is based on public information and my views are my own. The"
   },
   {
@@ -1814,7 +2102,7 @@
    "published": "2026-12-05T19:50:15+00:00",
    "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
    "isShort": false,
-   "views": 238246,
+   "views": 240492,
    "description": "You have to start asking your agents to do things that feel impossible, because agents are getting that much better. Let's talk about it\n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nSOURCES:\nhttps://x.com/poteto/status/2126754224843473374\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more"
   },
   {
@@ -1838,7 +2126,7 @@
    "published": "2026-12-05T15:12:40+00:00",
    "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
    "isShort": false,
-   "views": 195456,
+   "views": 206333,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing\n💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain Eng"
   },
   {
@@ -1862,7 +2150,7 @@
    "published": "2026-12-05T12:30:02+00:00",
    "url": "https://www.youtube.com/watch?v=vpuOkeuCjhU",
    "isShort": false,
-   "views": 10978,
+   "views": 11357,
    "description": "Would you let an AI agent touch your production database?\n\nDatabricks engineer Andre Landgraf plays our AI agent game. Six agents want access to production, four disasters need stopping, and he answers your questions from the community. Play along, pause before every answer, and post your score in the comments.\n\nPlay the game: https://resources.codebasics.io/ai-agent-prod\nTry Lakebase on Databrick"
   },
   {
@@ -1874,7 +2162,7 @@
    "published": "2026-12-05T05:33:06+00:00",
    "url": "https://www.youtube.com/watch?v=qkvfKK3NP8A",
    "isShort": false,
-   "views": 56525,
+   "views": 58469,
    "description": "Try Firecrawl: https://firecrawl.link/caleb-writes-code\nUse promo code CALEBCODES to get 1,000 free credits.\n\nQwen4-35B-A3B is released by Alibaba that targets consumer GPUs for local inference. It has engram module that is 20B meant to run on RAM separate from full model being in GPU. Different quantization methods exist, and more labs are doing QAT and here uniquely NVFP4 in KV cache for better "
   },
   {
@@ -1898,7 +2186,7 @@
    "published": "2026-12-04T23:50:36+00:00",
    "url": "https://www.youtube.com/shorts/FZcj_5EorEU",
    "isShort": true,
-   "views": 11426,
+   "views": 11468,
    "description": "RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch, they secured $3.8B in launch reservations.\n\nThe founders met studying aerospace engineering in Germany and started their own rocket company after finding out they couldn't work at SpaceX because of US export restrictions.\n\nThey've figured out how to build a much simpler "
   },
   {
@@ -1910,7 +2198,7 @@
    "published": "2026-12-04T22:57:14+00:00",
    "url": "https://www.youtube.com/shorts/f2s7AwqAd3Y",
    "isShort": true,
-   "views": 1918,
+   "views": 1937,
    "description": "An AI agent reads far more tokens than you type to answer one short question. Dell Deskside Agentic AI runs the whole pipeline locally on the Dell Pro Precision, with no per-token cost once the hardware is in place.\n\nDell Deskside Agentic AI: https://creatorfolio.co/channel-ucmwvtlzirruyyvrkjdpn4pa\n\nSource: Signal65 and Futurum Group, \"The Economics of Agentic AI: Cost Advantages of Dell AI Factor"
   },
   {
@@ -1922,7 +2210,7 @@
    "published": "2026-12-04T22:56:13+00:00",
    "url": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
    "isShort": false,
-   "views": 14860,
+   "views": 15030,
    "description": "Best platform for production RAG across documents, tables, and images!\n#Ad #DellCollab @DellTechnologies\n\nThe best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first.\n\nYou start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstat"
   },
   {
@@ -1958,7 +2246,7 @@
    "published": "2026-12-04T17:00:10+00:00",
    "url": "https://www.youtube.com/shorts/XXQ0UUxUV90",
    "isShort": true,
-   "views": 2313,
+   "views": 2336,
    "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas.\n\nIn this clip from IBM's Mixture of Experts podcast, we explore why playing with numbers, symbols, and ideas is more than just creativity. It's an essential part of what makes us human and helps us stay adaptable.\n\nAI ne"
   },
   {
@@ -1970,7 +2258,7 @@
    "published": "2026-12-04T16:48:06+00:00",
    "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
    "isShort": false,
-   "views": 1423127,
+   "views": 1434417,
    "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alternative to Chinese models like Kimi. Let's see if it's actually good.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -1982,7 +2270,7 @@
    "published": "2026-12-04T15:00:29+00:00",
    "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
    "isShort": false,
-   "views": 50977,
+   "views": 51328,
    "description": "Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a tenth of the hardware cost.\n\nIn this episode of Built to a Billion, co-founders Alex Haro and Ben Wild tell the story of how they turned an idea many experts thought was im"
   },
   {
@@ -1994,7 +2282,7 @@
    "published": "2026-12-04T14:14:38+00:00",
    "url": "https://www.youtube.com/shorts/OVuOPNQk4MQ",
    "isShort": true,
-   "views": 3259,
+   "views": 3363,
    "description": "Just out of college and aiming for a top tech job?\n\nThe real answer is about coding agents.\n\nAnd there's no shortcut around it.\n\nCan you guess what it takes?\n\nWatch full video - https://youtu.be/CkX6Y1qcfto?si=x0RweT42olETy2f3\n\nFollow me on Instagram - https://www.instagram.com/dhavalcodebasics/\n\n#codingagents #freshers #techcareers #aitools #codebasics #short"
   },
   {
@@ -2006,7 +2294,7 @@
    "published": "2026-12-04T14:00:38+00:00",
    "url": "https://www.youtube.com/watch?v=ggIiousIwMo",
    "isShort": false,
-   "views": 11608,
+   "views": 11844,
    "description": "This video is sponsored by SambaNova.\n\nTry SambaCloud: https://fandf.co/3VoDgzs\n\nEvery agent has a latency budget In this video I look at how fast inference changes what you can fit inside that budget, and build three patterns on SambaCloud.\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out"
   },
   {
@@ -2030,7 +2318,7 @@
    "published": "2026-12-04T13:24:06+00:00",
    "url": "https://www.youtube.com/watch?v=rAKtSB3c1AQ",
    "isShort": false,
-   "views": 187440,
+   "views": 196857,
    "description": "Your AI coding agent says \"Application successfully developed!\" But when you run it, authentication fails and half the APIs are broken. Is the LLM not intelligent enough? Or is the environment around it missing?\n\nThat gap is what Harness Engineering solves. In this video I explain what an agent harness is and how it differs from prompt engineering and context engineering. I also cover why it matte"
   },
   {
@@ -2042,7 +2330,7 @@
    "published": "2026-12-04T09:30:31+00:00",
    "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
    "isShort": false,
-   "views": 14484,
+   "views": 14580,
    "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~0PDbQslg1\n\nThis week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann hypothesis with help from Claude. Next, Kush reflects on what makes mathematics meaningful, tr"
   },
   {
@@ -2054,7 +2342,7 @@
    "published": "2026-12-04T05:15:41+00:00",
    "url": "https://www.youtube.com/shorts/byLuno5jEe0",
    "isShort": true,
-   "views": 154421,
+   "views": 157323,
    "description": "Qwen just released Qwen4-35B-A3B, the first open-weight Qwen 4 model, under Apache 2.0. It’s a 35B mixture-of-experts model with about 3B active per token, takes text, images and video, and has a 1M-token context. Here is how it compares according to Qwen, and how much memory each quantization needs to run it locally.\n\nQwen’s post: https://x.com/Alibaba_Qwen/status/2128672205282435077\nModel on Hug"
   },
   {
@@ -2066,7 +2354,7 @@
    "published": "2026-12-04T02:45:10+00:00",
    "url": "https://www.youtube.com/shorts/jkOTji-9_ro",
    "isShort": true,
-   "views": 5819,
+   "views": 5847,
    "description": "Reports suggest a top lab has cracked RSA encryption. We examine the math behind these rumors and what they mean for security.\n\nRecent claims regarding RSA encryption being compromised have caused concern across the cybersecurity community. This video breaks down the technical reality, using prime factorization to show exactly how complex these systems are and why a breakthrough is significantly m"
   },
   {
@@ -2126,7 +2414,7 @@
    "published": "2026-12-03T19:02:34+00:00",
    "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
    "isShort": true,
-   "views": 57419,
+   "views": 60344,
    "description": "MedGemma 2 is Google’s new open model for healthcare, built on Gemma 4. It can now call tools: it pulls patient records, writes code to calculate clinical scores and cites guidelines. It comes in two sizes, a 26B mixture of experts (4B active) for hospital servers and a small E4B model that runs offline on phones and laptops.\n\nGoogle’s announcement: https://blog.google/innovation-and-ai/technology"
   },
   {
@@ -2138,7 +2426,7 @@
    "published": "2026-12-03T18:00:38+00:00",
    "url": "https://www.youtube.com/watch?v=bqDLbT1X9Y4",
    "isShort": false,
-   "views": 211844,
+   "views": 220431,
    "description": "Join our free 4-week bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp\n\nI've interviewed hundreds of AI engineers, first at AWS and now at my own company. And I've noticed that most candidates know the textbook answers but struggle with real-world engineering decisions.\n\nIn this video, I break down **9 common AI engineering interview questions**, with three levels"
   },
   {
@@ -2162,7 +2450,7 @@
    "published": "2026-12-03T15:30:18+00:00",
    "url": "https://www.youtube.com/shorts/N-N3QkUw-4M",
    "isShort": true,
-   "views": 8203,
+   "views": 8290,
    "description": "NVIDIA’s new Nemotron 3.5 Transcribe is the top open model on the Open ASR leaderboard, and it labels who’s talking while it writes the words. Subscribe if you want to see a full video about it."
   },
   {
@@ -2174,7 +2462,7 @@
    "published": "2026-12-03T14:49:59+00:00",
    "url": "https://www.youtube.com/watch?v=6HK7J7HxjJI",
    "isShort": false,
-   "views": 17985,
+   "views": 18537,
    "description": "Get Wisper flow here:- https://wisprflow.ai/india?utm_source=youtube&utm_medium=creator&utm_campaign=2026-11-krish-naik-v01&utm_content=integration-60s&utm_term=youtube-video\n\n🎁 Code: K7MP2XR9QL4T\n\nHow to redeem:\n\n- Download Wispr Flow at wisprflow.ai/download and sign in (or sign up) with your email.\n- Open Settings → Plans and Billing.\n- Tap \"Add promo code\" at the bottom, enter K7MP2XR9QL4T, an"
   },
   {
@@ -2210,7 +2498,7 @@
    "published": "2026-12-03T09:52:34+00:00",
    "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
    "isShort": false,
-   "views": 253366,
+   "views": 254592,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://github.com/anthropics/formal-math/tree/main/lattices\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B S"
   },
   {
@@ -2222,7 +2510,7 @@
    "published": "2026-12-03T02:50:36+00:00",
    "url": "https://www.youtube.com/watch?v=ohywCdMic6w",
    "isShort": false,
-   "views": 84829,
+   "views": 85590,
    "description": "RSA 2048 encryption is facing new scrutiny as AI models and quantum algorithms advance. We examine the reality of modern cryptographic security.\n\nShor's algorithm remains the primary threat to current RSA standards, theoretically enabling the decryption of long-standing digital security protocols. This video breaks down the technical basis for these concerns, including Elon Musk's recent commentar"
   },
   {
@@ -2258,7 +2546,7 @@
    "published": "2026-12-03T01:00:10+00:00",
    "url": "https://www.youtube.com/watch?v=KNaiEGPfzhc",
    "isShort": false,
-   "views": 18525,
+   "views": 18718,
    "description": "Get started with Eney: https://bit.ly/Eney_ColeMedin2\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n\"Your prompts should feel a little delusional.\" That's what a lot of people are saying about coding agents right now, and it's half right, which i"
   },
   {
@@ -2282,7 +2570,7 @@
    "published": "2026-12-02T19:53:19+00:00",
    "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
    "isShort": false,
-   "views": 1992196,
+   "views": 1996463,
    "description": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description\n\nThe internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -2294,7 +2582,7 @@
    "published": "2026-12-02T17:45:54+00:00",
    "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
    "isShort": false,
-   "views": 89351,
+   "views": 90451,
    "description": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build Grok. Now he’s building River AI for founders whose token bills are growing and whose own customer data could help them train a better model. River has raised over $1 billion and recently surpassed $100 million in annual recurring revenue.\n\nIn this episode of Lightcone, J"
   },
   {
@@ -2318,7 +2606,7 @@
    "published": "2026-12-02T14:00:36+00:00",
    "url": "https://www.youtube.com/watch?v=P2icDBMbn2g",
    "isShort": false,
-   "views": 48018,
+   "views": 48392,
    "description": "In this video I look at Nemotron Labs Image, NVIDIA’s new model that turns the Nemotron 3 Nano LLM into an image generator. It writes each picture one token at a time, using a codebook of 196,560 patches.\n\nModel weights: https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B\nPaper: https://huggingface.co/papers/2611.31358 (also on arXiv: https://arxiv.org/abs/2611.31358)\nComfyUI nodes: https://"
   },
   {
@@ -2342,7 +2630,7 @@
    "published": "2026-12-02T13:30:13+00:00",
    "url": "https://www.youtube.com/watch?v=b3rI9rCKaU0",
    "isShort": false,
-   "views": 85872,
+   "views": 87001,
    "description": "This video is sponsored by Crusoe. Thanks to Crusoe for providing the GPUs used in this video.\nTry Crusoe → https://fandf.co/4dgJU0t\n\nWe fine-tune an open source LLM for the first time on the channel, end to end. The task: counting letters in a string, something models famously get wrong (the \"strawberry\" problem). We build the dataset, train with LoRA on a cloud GPU, and benchmark the result: fro"
   },
   {
@@ -2354,7 +2642,7 @@
    "published": "2026-12-02T11:16:24+00:00",
    "url": "https://www.youtube.com/shorts/KHrxjyKXj6o",
    "isShort": true,
-   "views": 4956,
+   "views": 5022,
    "description": "Kiriti Badam (OpenAI Codex) on whether LeetCode still matters, how much to practice, and how OpenAI's interview rounds have changed.\n\nFull conversation: https://youtu.be/QSWCHXccCC4\n\n#leetcode #openai #aiengineer"
   },
   {
@@ -2366,7 +2654,7 @@
    "published": "2026-12-02T09:36:15+00:00",
    "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
    "isShort": false,
-   "views": 203018,
+   "views": 203358,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Rya"
   },
   {
@@ -2390,7 +2678,7 @@
    "published": "2026-12-02T08:40:16+00:00",
    "url": "https://www.youtube.com/watch?v=kV-D4_weW3A",
    "isShort": false,
-   "views": 173302,
+   "views": 175715,
    "description": "Everyone is asking \"Will AI take my job?\" But that's the wrong question. The right question is: what kind of problems will YOU be capable of solving in the next 5 years?\n\nI've spent 15+ years in tech, built technology companies and trained thousands of professionals. In this video I share the 5 areas I personally believe will matter most over the next five years:\n\n1. Problem solving: identify prob"
   },
   {
@@ -2414,7 +2702,7 @@
    "published": "2026-12-01T21:22:13+00:00",
    "url": "https://www.youtube.com/watch?v=jI25v3pp5aY",
    "isShort": false,
-   "views": 241354,
+   "views": 242394,
    "description": "Google is not banning people because of T3 code, but a lot of people think they are... So Google UPDATED THEIR TERMS OF SERVICE to prove it's not, let's talk about it\n\nThank you Coderabbit for sponsoring! Check them out at: https://soydev.link/coderabbit\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4s"
   },
   {
@@ -2462,7 +2750,7 @@
    "published": "2026-12-01T18:36:01+00:00",
    "url": "https://www.youtube.com/shorts/7t-cUDouVkw",
    "isShort": true,
-   "views": 42216,
+   "views": 42762,
    "description": "\"Startups are in the perfect position. They've got nothing to lose. They're these little mosquitoes whizzing around instead of giant elephants lumbering.\"\n\nPG's advice for founders building through the AI shift: \"It still works to just think about something you wish existed and just go ahead and make it. In fact, it's better to just do that boldly than try and be cautious.\"\n\n\"Just don't even worry"
   },
   {
@@ -2474,7 +2762,7 @@
    "published": "2026-12-01T14:05:31+00:00",
    "url": "https://www.youtube.com/shorts/t18bDlt6a0k",
    "isShort": true,
-   "views": 6523,
+   "views": 6652,
    "description": "Money is pouring into AI, yet most projects still fall apart.\n\nThat mismatch is the reason a whole new role showed up, which is AI PM. And it’s why so many people are talking about it right now.\n\nWould you move into AI PM?\n\nWatch full video - https://youtu.be/JzrEsnAAXkc?si=Q9vJBpWGlVj4Zp-B\n\nFollow us on Instagram :\nDhaval - https://www.instagram.com/dhavalcodebasics/\nCodebasics - https://www.inst"
   },
   {
@@ -2498,7 +2786,7 @@
    "published": "2026-12-01T14:00:10+00:00",
    "url": "https://www.youtube.com/watch?v=awkIEc8nmNs",
    "isShort": false,
-   "views": 57193,
+   "views": 57374,
    "description": "In this video I look at Caveling-2-Mini and Fine Tune of Inkling 2 Mini which aims to give it the same intelligence for less thinking\n\nHF: https://huggingface.co/caveman-so/caveling-2-mini\nGGUF: https://huggingface.co/caveman-so/caveling-2-mini-GGUF\nBlog: https://caveman.so/news/introducing-caveling-2-mini\nHF Inkling-2-Mini-AntiLoop: https://huggingface.co/Chris0105/Inkling-2-Mini-AntiLoop\n\n2nd Ch"
   },
   {
@@ -2534,7 +2822,7 @@
    "published": "2026-12-01T03:26:24+00:00",
    "url": "https://www.youtube.com/watch?v=NOids3JEzGc",
    "isShort": false,
-   "views": 61777,
+   "views": 63179,
    "description": "Wispr Flow Notetaker is free to use. Get 1 month of Wispr Flow Pro free: https://wisprflow.ai/?promo_code=CALEBWRITESCODE&creator_name=Caleb+Writes+Code.\n\nRiemann Hypothesis has been solved by AI, but what exactly is it? What significance is there for actually solving the hypothesis? How does Euler, Guass, Euclid, and Riemann all have to do with the progression towards the unsolved hypothesis that"
   },
   {
@@ -2570,7 +2858,7 @@
    "published": "2026-11-30T20:34:51+00:00",
    "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
    "isShort": false,
-   "views": 1794207,
+   "views": 1799815,
    "description": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/\n\nGTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -2618,7 +2906,7 @@
    "published": "2026-11-30T16:34:02+00:00",
    "url": "https://www.youtube.com/watch?v=I2uKGtp57r8",
    "isShort": false,
-   "views": 51038,
+   "views": 51346,
    "description": "Open a Revolut Business account and get a $200 welcome bonus: https://get.revolut.com/Kjth/nn8ax572\n\nAnthropic just showed how they used Claude Code and their own AI software factory to migrate the most critical part of their infrastructure from Python to Rust. I break down why they needed a factory in the first place, how it works, and the lessons they learned, which apply no matter what you're b"
   },
   {
@@ -2630,7 +2918,7 @@
    "published": "2026-11-30T15:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=B73FE9Pypt0",
    "isShort": false,
-   "views": 29191,
+   "views": 29342,
    "description": "Supabase (S20) is a backend-as-a-service built around Postgres and it’s completely changed the way companies manage their data. Today they oversee more than 50 million databases and deploy over a million new ones every week - 70% of which are created by AI agents. In this episode of How to Build the Future, co-founders Paul Copplestone and Ant Wilson sat down with YC’s Jared Friedman and Harj Tagg"
   },
   {
@@ -2642,7 +2930,7 @@
    "published": "2026-11-30T14:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=mvqsiQk5iqQ",
    "isShort": false,
-   "views": 32494,
+   "views": 32640,
    "description": "Gemini API tool retrieval and code mode cut my agent's input tokens from about 564,000 to 30,000 on the same task, with the same correct answer. This video explains how code mode (code execution with MCP) keeps raw tool results out of the context window, how Gemini's tool retrieval (tool_search and defer_loading) loads only the tool definitions the model asks for, and how to wire the two into one "
   },
   {
@@ -2666,7 +2954,7 @@
    "published": "2026-11-30T12:30:26+00:00",
    "url": "https://www.youtube.com/watch?v=4xUdRSf5Vs0",
    "isShort": false,
-   "views": 50186,
+   "views": 51335,
    "description": "Explore Zapier: https://zc.s.gy/uKoFMh\n\nA senior data engineer shows you how he uses AI tools in his day to day life. We will also discuss what tools and mindset one needs to have to stay ahead in AI automation era.\n \nWe invited Harun, who is a senior data engineer with 10+ years of experience. He has built a digital DE twin which helps him in his day to day work. Then he goes over how he uses AI "
   },
   {
@@ -2678,7 +2966,7 @@
    "published": "2026-11-30T12:01:37+00:00",
    "url": "https://www.youtube.com/shorts/SJeFX5ypW2g",
    "isShort": true,
-   "views": 4971,
+   "views": 5054,
    "description": "Learning AI PM skills is only the first half.\nMost people stop there, and recruiters never see the proof.\n\nThe other half is showing how you think and work. That’s what turns skills into real opportunities.\n\nWhat would you show a recruiter today?\n\nWatch full video - https://youtu.be/JzrEsnAAXkc?si=Q9vJBpWGlVj4Zp-B\n\nFollow us on Instagram :\nDhaval - https://www.instagram.com/dhavalcodebasics/\nCodeb"
   },
   {
@@ -2702,7 +2990,7 @@
    "published": "2026-11-30T03:05:05+00:00",
    "url": "https://www.youtube.com/watch?v=0ruLMRFezcQ",
    "isShort": false,
-   "views": 36223,
+   "views": 36500,
    "description": "Discord infrastructure management shows how a single message scales to millions of users. Learn the systems handling massive delivery loads.\n\nScaling a real-time messaging platform requires precise engineering to handle the fan-out problem where one message triggers millions of deliveries. We examine the core challenges of maintaining low latency across massive servers and the architectural trade-"
   },
   {
@@ -2726,7 +3014,7 @@
    "published": "2026-11-29T19:37:38+00:00",
    "url": "https://www.youtube.com/watch?v=YGg5bBlA5bE",
    "isShort": false,
-   "views": 127859,
+   "views": 129001,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/17-insane-github\n💎 Get all course resources 100% free: https://go.nicksaraev.com/github-repos\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help pe"
   },
   {
@@ -2738,7 +3026,7 @@
    "published": "2026-11-29T18:44:28+00:00",
    "url": "https://www.youtube.com/watch?v=CLn76c8ESq4",
    "isShort": false,
-   "views": 611259,
+   "views": 635052,
    "description": "Understand ALL core AI concepts in 1 complete video from Alan Turing (1950) and Machine Learning (with live Python scikit-learn code) to Deep Learning, Neural Networks, Transformers, LLMs, RAG, Reasoning Models, AI Agents, MCP & a complete 2027 AI Roadmap! No boring blackboard theory, pure visual animations, desi analogies, and real engineering intuition.\n\n➡ Ultimate Job-Ready Data Science Course "
   },
   {
@@ -2762,7 +3050,7 @@
    "published": "2026-11-29T14:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=UauJ9ELI0xQ",
    "isShort": false,
-   "views": 41703,
+   "views": 41867,
    "description": "In this video I look at SenseNova Loop-9B which fits in nicely between NVIDIA's Dory 4B and the previous Inkling 2 Mini from Thinking Machines\n\nHF: https://huggingface.co/sensenova/SenseNova-Loop-9B\nGitHub: https://github.com/OpenSenseNova/SenseNova-Loop\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Age"
   },
   {
@@ -2786,7 +3074,7 @@
    "published": "2026-11-29T13:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=l70fi64ZYuY",
    "isShort": false,
-   "views": 94423,
+   "views": 94862,
    "description": "https://100xdevs.com is the only OFFICIAL website to purchase our cohorts.\n\nAnthropic moved the API behind Claude from Python to Rust, a service handling millions of requests a day, in about 6–8 months. The surprising part: engineers spent their time on verification, not on writing code.\n\n\nRead the blog: https://www.anthropic.com/research/migrating-api-to-rust\n\nTimestamps\n0:00 Anthropic moved its "
   },
   {
@@ -2810,7 +3098,7 @@
    "published": "2026-11-29T05:27:58+00:00",
    "url": "https://www.youtube.com/watch?v=IsWEWB-Ownk",
    "isShort": false,
-   "views": 13731,
+   "views": 13778,
    "description": "My AI software factory takes an idea all the way from a rough request to working software running live, planning it, breaking it into pieces, building and checking every one, with me only stepping in where it really needs a human. On this stream I'm running it live on your ideas, and walking through how it works and what I've learned building it. It even built us a game to play along with!\n\nIf you"
   },
   {
@@ -2846,7 +3134,7 @@
    "published": "2026-11-28T15:00:02+00:00",
    "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
    "isShort": false,
-   "views": 119774,
+   "views": 120086,
    "description": "In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness.  \n\nTry QM here: https://labs.ycombinator.com/qm/\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n\n00:00 - Intro\n00:16 - What’s changed in building at YC over the last 6 "
   },
   {
@@ -2870,7 +3158,7 @@
    "published": "2026-11-28T14:00:07+00:00",
    "url": "https://www.youtube.com/watch?v=rOOG2O3GrpE",
    "isShort": false,
-   "views": 223828,
+   "views": 228855,
    "description": "Thanks to Dell for Sponsoring the Compute\n#DellProPrecision #DellTech #NVIDIA #DellProMax \n\nIn this video I look at HARU-4B a local Bidirectional voice model, which you can run locally and can be fine tuned for assistants.\n\nBlog: https://blog.higurashi.ai/melte/haru4b/\nHF: https://huggingface.co/higurashi-ai/Haru-4B\nCommunity GGUF: https://huggingface.co/sakasegawa/Haru-4B-GGUF\n\n2nd Channel:  http"
   },
   {
@@ -2882,7 +3170,7 @@
    "published": "2026-11-28T14:00:05+00:00",
    "url": "https://www.youtube.com/watch?v=N3lMEjynpr8",
    "isShort": false,
-   "views": 11997,
+   "views": 12048,
    "description": "Long-running agents fill their context windows with files, terminal logs, and their own notes, and any of those can push them in the wrong direction. Researchers call this context rot and describe five ways it happens: context poisoning, context distraction, context confusion, context clash, and self-conditioning. This video explains each failure mode using a coding agent that migrates a codebase "
   },
   {
@@ -2894,7 +3182,7 @@
    "published": "2026-11-28T13:00:09+00:00",
    "url": "https://www.youtube.com/watch?v=cgPCgLaVafE",
    "isShort": false,
-   "views": 39789,
+   "views": 42239,
    "description": "FDE role simply explained. In this video, we will understand what exactly is this FDE role? What do FDEs do in their day to day life and how is it different from AI engineer role.\n\nCheck out our LIVE FDE Cohort: https://resources.codebasics.io/fde-c1-yt\n\nDo you want to learn technology from me? Check https://codebasics.io/?utm_source=description&utm_medium=yt&utm_campaign=description&utm_id=descri"
   },
   {
@@ -2906,7 +3194,7 @@
    "published": "2026-11-28T06:53:02+00:00",
    "url": "https://www.youtube.com/watch?v=L21L4ugR23M",
    "isShort": false,
-   "views": 60873,
+   "views": 61503,
    "description": "🚀 Building an AI demo is exciting. But how do you turn it into a reliable, secure, scalable, and affordable application?\n\nIn this video, I introduce our Complete AI System Design and Infrastructure Bootcamp and explain why building production AI requires more than connecting a model and writing a prompt.\n\nWe discuss what happens when thousands of users arrive together, how to ground AI answers, co"
   },
   {
@@ -2930,7 +3218,7 @@
    "published": "2026-11-27T17:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=QSWCHXccCC4",
    "isShort": false,
-   "views": 293406,
+   "views": 298988,
    "description": "Join our free 4-week bootcamp to become AI job-ready in 2027:https://education.levelup-labs.ai/bootcamp\n\nKiriti has spent over a decade building AI systems, worked on Google's massive ads infrastructure, was a founding engineer at an AI startup acquired by NVIDIA, and most recently was part of OpenAI's Codex team. \n\nIn this conversation with Kiriti, we break down how to become an AI engineer in 20"
   },
   {
@@ -2942,7 +3230,7 @@
    "published": "2026-11-27T16:08:25+00:00",
    "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
    "isShort": false,
-   "views": 2992881,
+   "views": 3054938,
    "description": "Get 67% off VPS hosting with Hostinger's Black Friday sale. Use code FIRESHIP for an extra discount - https://hostinger.com/fireship\n\nThe junior dev job is dead, open source is drowning in slop, and npm install is a gamble. Here are 10 trends every dev needs to watch in 2027 to avoid the permanent underclass.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -2954,7 +3242,7 @@
    "published": "2026-11-27T14:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=W8MYFyGxSas",
    "isShort": false,
-   "views": 94851,
+   "views": 95170,
    "description": "In this video I look at Thinking Labs's new local looped transformer Inkling 2 Mini a 26B MoE model that many are \n\nBlog: https://thinkingmachines.ai/news/inkling-2-mini/\nHF: https://huggingface.co/thinkingmachines/Inkling-2-Mini\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form be"
   },
   {
@@ -2978,7 +3266,7 @@
    "published": "2026-11-27T12:51:05+00:00",
    "url": "https://www.youtube.com/watch?v=v9zkAnjQw2Y",
    "isShort": false,
-   "views": 67305,
+   "views": 67466,
    "description": "Forward Deployed Engineer (FDE) is one of the hottest career roles in AI right now. An FDE is roughly 70% AI engineering and 30% customer work: finding the real problem, scoping it, and shipping the solution inside a client's systems.\n\nCheck out the FDE Cohort: https://resources.codebasics.io/fde-c1-yt\n\nIn this video, we walks through our new live cohort, AI Engineer to Forward Deployed Engineer: "
   },
   {
@@ -3014,7 +3302,7 @@
    "published": "2026-11-27T08:42:30+00:00",
    "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
    "isShort": false,
-   "views": 246483,
+   "views": 246827,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The security report is available here:\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf\n\nSeparable Subsurface Scattering paper:\nhttps://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scattering-with-activision-blizzard/\n\nSources:\n- https://x.com/PromptLLM/status/212489"
   },
   {
@@ -3026,7 +3314,7 @@
    "published": "2026-11-27T07:28:47+00:00",
    "url": "https://www.youtube.com/watch?v=BtZ3nAk03m8",
    "isShort": false,
-   "views": 14584,
+   "views": 14893,
    "description": "github code: https://github.com/krishnaik06/Ai-Safety-And-LLM-Security\nHow do you add safety checks to an AI application? In this video, we explore NVIDIA NeMo Guardrails as part of our AI Safety and Security series.\n\nBuilding an LLM application goes beyond generating answers. We also need to consider how it handles unsafe requests, sensitive information, unexpected inputs, and responses that fall"
   },
   {
@@ -3038,7 +3326,7 @@
    "published": "2026-11-27T03:00:33+00:00",
    "url": "https://www.youtube.com/shorts/5cqh54tKw6Y",
    "isShort": true,
-   "views": 32140,
+   "views": 32158,
    "description": "Google researchers froze a Gemini model and let another AI rewrite the code around it.\nThe coding agent went from solving 5% of held-out tasks to 40%.\n\n#AIAgents #Gemini #ClaudeCode"
   },
   {
@@ -3062,7 +3350,7 @@
    "published": "2026-11-26T15:12:38+00:00",
    "url": "https://www.youtube.com/watch?v=2F9aV96P1Ws",
    "isShort": false,
-   "views": 38358,
+   "views": 38677,
    "description": "P versus NP is the most significant open question in computer science. Learn how algorithmic complexity impacts digital security.\n\nThis video examines the fundamental challenge of P versus NP and why finding a solution remains elusive. We look at classic examples like subset sum to illustrate how checking a problem is often computationally trivial while finding the solution requires exponential ti"
   },
   {
@@ -3098,7 +3386,7 @@
    "published": "2026-11-26T08:37:46+00:00",
    "url": "https://www.youtube.com/watch?v=n7sQzCCkfrk",
    "isShort": false,
-   "views": 9261,
+   "views": 9294,
    "description": "Join me in Bengaluru for Build with IBM Bob — It’s More Than Just a Vibe! 🚀\n\nI was invited to present awards, and I also had the opportunity to explore the venue, meet the developers, and discover the applications they were building with IBM Bob.\n\nIn this vlog, we take a look around IBM Bob ki Rasoi, explore AI SDLC, visit the booths, and speak with participants about their ideas. We also head ins"
   },
   {
@@ -3110,7 +3398,7 @@
    "published": "2026-11-26T01:00:06+00:00",
    "url": "https://www.youtube.com/watch?v=f1gAilgILeI",
    "isShort": false,
-   "views": 12579,
+   "views": 12657,
    "description": "Get started with Eney: https://bit.ly/Eney_ColeMedin\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nAttackers are using AI to find and exploit bugs faster than ever, so I used the same approach on one of my own projects before anyone else could. I"
   },
   {
@@ -3170,7 +3458,7 @@
    "published": "2026-11-25T18:27:23+00:00",
    "url": "https://www.youtube.com/watch?v=F7QcpCl0Lg4",
    "isShort": false,
-   "views": 261756,
+   "views": 262910,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/claude-artifacts-now\n💎 Get all course resources 100% free: https://go.nicksaraev.com/claude-artifacts-now-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn p"
   },
   {
@@ -3182,7 +3470,7 @@
    "published": "2026-11-25T17:19:51+00:00",
    "url": "https://www.youtube.com/watch?v=Jatwf_XOncE",
    "isShort": false,
-   "views": 2774260,
+   "views": 2788316,
    "description": "Start a free 14-day CodeRabbit Explain trial, no credit card required: https://coderabbit.link/fireship-012\n\nA 41 day conversation with Claude just spat out 17 million lines of Lean that claim to prove the Riemann Hypothesis, the most famous unsolved problem in math. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -3194,7 +3482,7 @@
    "published": "2026-11-25T17:19:05+00:00",
    "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
    "isShort": true,
-   "views": 10878,
+   "views": 10905,
    "description": "Startup School is coming to the UK!\n\nHear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.\n\nAnd join the best builders and hackers from across Europe for a day of talks and sessions with YC partners in London on February 6.\n\nSpace is limited. Apply to attend at events.ycombinator.com/startup-school-europ"
   },
   {
@@ -3206,7 +3494,7 @@
    "published": "2026-11-25T17:01:45+00:00",
    "url": "https://www.youtube.com/watch?v=Ane0wdhb4wo",
    "isShort": false,
-   "views": 42966,
+   "views": 43324,
    "description": "FireCrawl: https://firecrawl.link/caleb-writes-code\n\nLoop Transformers dates back to Universal Transformers where we had token level control over how many times layers were looped using Adaptive Compute Time (ACT) and dynamic halting, but inference gets tricky.\nModern looped models now loop the middle layer which ablation study showed the highest performance curbing the drawbacks. Latent level rea"
   },
   {
@@ -3230,7 +3518,7 @@
    "published": "2026-11-25T13:30:15+00:00",
    "url": "https://www.youtube.com/watch?v=X5rI6dtEThA",
    "isShort": false,
-   "views": 17025,
+   "views": 17090,
    "description": "Build an AI second brain for your company with n8n and Claude. It reads your Google Drive, Slack and database, learns from people's heads, respects who is allowed to see what, and answers in Slack or straight inside Claude.\n\nFree setup guide + workflow kit (import all workflows in one click): https://codebasics.io/resources/build-second-brain-using-claude-and-n8n\n\nGet started with n8n: https://n8n"
   },
   {
@@ -3254,7 +3542,7 @@
    "published": "2026-11-25T09:54:23+00:00",
    "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
    "isShort": false,
-   "views": 186788,
+   "views": 187000,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://nasqret.github.io/riemann-rev/guide/proof-guide.pdf\nhttps://alpo.ge/remark.pdf\n\nCompression and building in public:\nhttps://x.com/altryne/status/2124585496013926707\nhttps://x.com/slimer48484/status/2124414071349104804\nhttps://riemann.verifytask.cn/\nhttps://pequalnp.com/\n\n🙏 We"
   },
   {
@@ -3266,7 +3554,7 @@
    "published": "2026-11-24T22:00:43+00:00",
    "url": "https://www.youtube.com/watch?v=pdRDp3iULGk",
    "isShort": false,
-   "views": 91232,
+   "views": 91364,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/cia-hacked\n💎 Get all course resources 100% free: https://go.nicksaraev.com/cia-hacked-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help"
   },
   {
@@ -3278,7 +3566,7 @@
    "published": "2026-11-24T20:00:10+00:00",
    "url": "https://www.youtube.com/shorts/7XC1A1TXMok",
    "isShort": true,
-   "views": 19767,
+   "views": 20013,
    "description": "Which Claude Model Should You Use? \n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\n#ai #coding #programming"
   },
   {
@@ -3302,7 +3590,7 @@
    "published": "2026-11-24T17:06:17+00:00",
    "url": "https://www.youtube.com/watch?v=DnDoeB32TqI",
    "isShort": false,
-   "views": 14269,
+   "views": 14296,
    "description": "A major FAA system failure recently grounded thousands of flights across the United States. We break down the technical communication breakdown behind this massive air traffic control disruption.\n\nAir traffic control relies on complex, real-time coordination between ground systems and pilots in the sky. When these systems fail, the result is a cascade of cancellations that impacts national airspac"
   },
   {
@@ -3314,7 +3602,7 @@
    "published": "2026-11-24T15:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
    "isShort": false,
-   "views": 648935,
+   "views": 657034,
    "description": "On November 21, 2026, Boom Supersonic (YC W16) fired its prototype engine core for the first time. In this episode of Hard Tech, YC’s Jared Friedman goes inside Boom’s Colorado Superpower Superfactory with founder and CEO Blake Scholl to see how they are building a jet engine from scratch.\n\nThe company is developing a shared core for two products: Superpower, a natural-gas turbine for AI data cent"
   },
   {
@@ -3326,7 +3614,7 @@
    "published": "2026-11-24T14:10:11+00:00",
    "url": "https://www.youtube.com/watch?v=4MVd6DYZGO0",
    "isShort": false,
-   "views": 17928,
+   "views": 18086,
    "description": "In this video, I return the ZGX Fury to put it through it's paces for training and fine-tuning models, including with RL and multi-lora serving.\n\nThis video is sponsored by HP and NVIDIA\n\nHP ZGX Fury : https://bit.ly/4j9Ra1q\nHP Z LinkedIn Page: https://bit.ly/4iCmC8k\nQuickSpecs: https://bit.ly/3VfBq3S\nDatasheet: https://bit.ly/4C05Mbe\n\nHP ZGX Fury Sizzle Video: https://bit.ly/4iQGCmx\n\nPrevious Fur"
   },
   {
@@ -3362,7 +3650,7 @@
    "published": "2026-11-24T12:30:39+00:00",
    "url": "https://www.youtube.com/watch?v=_6EOI2J6vs8",
    "isShort": false,
-   "views": 51057,
+   "views": 51441,
    "description": "Freshers and college students are confused about their careers due to AI. In this video, I will share my candid views on how the job markets, college education is changing and what they should do in order to build a good sustainable career.\n\nResource: https://codebasics.io/resources/ai-is-taking-fresher-jobs-heres-what-you-should-do-now\n\nMaitreya: https://www.linkedin.com/in/maitreya-mishra-contac"
   },
   {
@@ -3374,7 +3662,7 @@
    "published": "2026-11-24T12:26:10+00:00",
    "url": "https://www.youtube.com/shorts/d22eGGGa8f0",
    "isShort": true,
-   "views": 8507,
+   "views": 8578,
    "description": "Is vibe coding now a must-have PM skill?\n\nWe asked someone who hires PMs at Swiggy.\n\nThe answer might change how you prep.\n\nFollow us on Instagram :\nDhaval - https://www.instagram.com/dhavalcodebasics/\nCodebasics - https://www.instagram.com/codebasicshub\n\nwatch full video - https://youtu.be/CkX6Y1qcfto?si=d8FPNZSZKkO0diP4\n\n#vibecoding #productmanager #productmanagement #pminterview #short"
   },
   {
@@ -3422,7 +3710,7 @@
    "published": "2026-11-23T19:14:30+00:00",
    "url": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
    "isShort": false,
-   "views": 1917103,
+   "views": 1922545,
    "description": "Railway is the smoothest way to deploy software: https://railway.com/?referralCode=fireship\n\nGoogle just dropped Gemini 4 Neon, a mid tier model that somehow outscores its own three week old flagship. Let's break it down.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -3434,7 +3722,7 @@
    "published": "2026-11-23T19:00:15+00:00",
    "url": "https://www.youtube.com/shorts/l1PlTcVGqok",
    "isShort": true,
-   "views": 34658,
+   "views": 34963,
    "description": "You need to know this about Fable 5.2\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏"
   },
   {
@@ -3446,7 +3734,7 @@
    "published": "2026-11-23T16:30:30+00:00",
    "url": "https://www.youtube.com/watch?v=4nnFw0TPDKM",
    "isShort": false,
-   "views": 84080,
+   "views": 85715,
    "description": "In this video I look at a recent research project from HuggingFace to train a set of LoRA adapters for the Qwen3.8-27B to make the model better for using with open coding harnesses.\n\nBlog post: https://huggingface.co/blog/harness-adapters-at-scale\nHarness Hub: https://huggingface.co/harness-hub\nSuper-adapter : https://huggingface.co/harness-hub/Qwen3.8-27B-super-adapter\nPi: https://huggingface.co/"
   },
   {
@@ -3458,7 +3746,7 @@
    "published": "2026-11-23T15:23:29+00:00",
    "url": "https://www.youtube.com/watch?v=0q0UbO4oqgQ",
    "isShort": false,
-   "views": 25931,
+   "views": 25987,
    "description": "Attackers are using AI to find and exploit vulnerabilities faster than ever, and a lot of those attacks now go straight through our coding agents. In this video I cover real attacks from the last few weeks, the basics you can do right now to lock down your setup, and a free skill I built that audits your whole agent configuration for you!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nBlacksmith: run your GitHub Ac"
   },
   {
@@ -3470,7 +3758,7 @@
    "published": "2026-11-23T13:37:41+00:00",
    "url": "https://www.youtube.com/watch?v=jlEpcKwTc8Q",
    "isShort": false,
-   "views": 272148,
+   "views": 276511,
    "description": "Sharing a roadmap feels outdated in 2026, so this video is my honest take on what's actually happening in the job market. I use real placement data from Super 30, what interviews are asking right now, and what I'd spend my time learning if I were starting today.\n\n\nTimestamps\n0:00 Intro\n0:51 What this video covers (7 parts)\n2:13 Part 1: Super 30 placement stats\n6:06 Part 2: Small vs big company tox"
   },
   {
@@ -3494,7 +3782,7 @@
    "published": "2026-11-23T07:37:52+00:00",
    "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
    "isShort": false,
-   "views": 282784,
+   "views": 283042,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.anthropic.com/research/claude-black-hole-physics\nhttps://hexagonmath.org/2611.00175v1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewa"
   },
   {
@@ -3518,7 +3806,7 @@
    "published": "2026-11-22T17:12:15+00:00",
    "url": "https://www.youtube.com/watch?v=ge5gfniFEnk",
    "isShort": false,
-   "views": 29543,
+   "views": 29770,
    "description": "#ZapierPartner I use Zapier MCP + SDK to find my video ideas every week. Try it free: https://bit.ly/4yC0gbW\n\nYour CPU has RAM. Your GPU has VRAM. They are separate pools, they can’t directly see each other’s data, and moving data between them is often the slowest part of the whole job.\n\nNvidia’s RTX Spark chip changes this with 128GB of unified memory shared between CPU and GPU. That one architec"
   },
   {
@@ -3530,7 +3818,7 @@
    "published": "2026-11-22T15:00:39+00:00",
    "url": "https://www.youtube.com/watch?v=B2rFx4Fy1us",
    "isShort": false,
-   "views": 393235,
+   "views": 394460,
    "description": "It used to be that the Open Weight models were only a LITTLE behind, but it's gotten worse and we have to talk about it. \n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming"
   },
   {
@@ -3554,7 +3842,7 @@
    "published": "2026-11-22T13:36:41+00:00",
    "url": "https://www.youtube.com/watch?v=69LqL2g9sr8",
    "isShort": false,
-   "views": 16561,
+   "views": 16614,
    "description": "Checkout Tiger Cloud here:-https://fandf.co/3UK4S1P\n\nIn this video, we explore how to manage, analyze, and query high-volume time-series data at scale using Tiger Cloud from Tiger Data—powered by PostgreSQL and the TimeScale DB extension.\n\nWe set up a managed cloud database via CLI and MCP, execute queries over 1.7 million rows of IoT sensor data, implement automated anomaly detection, optimize pe"
   },
   {
@@ -3578,7 +3866,7 @@
    "published": "2026-11-22T04:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=SWj4o8QadPM",
    "isShort": false,
-   "views": 101233,
+   "views": 101789,
    "description": "Try Verda Inference today: frontier open models like Kimi K3.1 Pro and Deepseek V4.1 through one OpenAI-compatible API. Switch in three lines: base URL, API key, model ID. \n\nUse Code CALEB-75 and save 75% in your next top-up (up to $75)\n\nhttps://verda.com/inference?utm_source=cwc&utm_medium=sponsorship&utm_campaign=bundle_h2_2026&utm_content=pvsnp\n\nP vs NP is one of the biggest open problems in co"
   },
   {
@@ -3650,7 +3938,7 @@
    "published": "2026-11-20T19:49:02+00:00",
    "url": "https://www.youtube.com/watch?v=rMaMe32qQkA",
    "isShort": false,
-   "views": 1258323,
+   "views": 1260692,
    "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-1\n\nHackers hijacked 178 major websites through Optimizely, a single Base64 string took over Java servers, and a 10-year-old Nginx bug put 225 million websites at risk, all in three days. Let's dive in.\n\nWant more Fi"
   },
   {
@@ -3746,7 +4034,7 @@
    "published": "2026-11-20T05:58:15+00:00",
    "url": "https://www.youtube.com/watch?v=jYLWb4wXMPw",
    "isShort": false,
-   "views": 421765,
+   "views": 423626,
    "description": "This video is sponsored by Bluehost\nCheckout Bluehost: https://bluehost.sjv.io/1GANj6 \n\nEnroll in The Ultimate Content Creator Bootcamp - All Secrets Revealed: https://www.codewithharry.com/courses/the-ultimate-content-creator-bootcamp\n\n⏱️TimeStamps\n00:00 - Introduction\n01:05 - Tip 1\n03:24 - Tip 2\n05:36 - Special Product That I Made using AI\n09:15 - Tip 3\n12:32 - Tip 4\n14:51 - Tip 5\n16:15 - Using "
   },
   {
@@ -3782,7 +4070,7 @@
    "published": "2026-11-20T00:41:40+00:00",
    "url": "https://www.youtube.com/watch?v=4TnNitqm8uM",
    "isShort": false,
-   "views": 161886,
+   "views": 162065,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/anthropic-eating-world\n💎 Get all course resources 100% free: https://go.nicksaraev.com/anthropic-eating-world-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\n"
   },
   {
@@ -3806,7 +4094,7 @@
    "published": "2026-11-19T20:03:10+00:00",
    "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
    "isShort": false,
-   "views": 161015,
+   "views": 161514,
    "description": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent RSI. And even all this isn’t quite the main story, is it? We now have data on what drives model improvement, how close AI is to automating AI, and whether, as Dario Amodei of Anth"
   },
   {
@@ -3854,7 +4142,7 @@
    "published": "2026-11-19T19:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=3CxWXjuEtt4",
    "isShort": false,
-   "views": 173001,
+   "views": 180791,
    "description": "Join our free 4-week bootcamp to become AI job-ready in 2027:https://education.levelup-labs.ai/bootcamp\n\nWhat does it actually take to build a personal AI agent like ChatGPT Dots, Meta Muse, or Grokbot from scratch?\n\nIn this video, I break down the system design behind personal AI agents using a practical example called Fuse. \n\nWe'll explore the architecture, key components, and engineering decisi"
   },
   {
@@ -3878,7 +4166,7 @@
    "published": "2026-11-19T17:40:33+00:00",
    "url": "https://www.youtube.com/watch?v=Qxor6jpfSiU",
    "isShort": false,
-   "views": 1136764,
+   "views": 1138263,
    "description": "Use all your coding agents side by side in one IDE with JetBrains Air: https://jb.gg/JetBrainsAir-in-IDEs\n\nSolid 2.0 is the framework's first major release in over five years. Why should you care? Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -3938,7 +4226,7 @@
    "published": "2026-11-19T09:26:19+00:00",
    "url": "https://www.youtube.com/watch?v=Cy7Wz6Z4TWU",
    "isShort": false,
-   "views": 226943,
+   "views": 227292,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The DeepMind AlphaGenome paper is available here:\nhttps://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/\n\nInterview with creator Dr. Pushmeet Kohli:\nhttps://www.youtube.com/watch?v=Wkaw03p3BrM\n\n🙏 We would like to thank our generous Patreon supporters who make Two "
   },
   {
@@ -4046,7 +4334,7 @@
    "published": "2026-11-18T14:44:43+00:00",
    "url": "https://www.youtube.com/watch?v=Hvofe7uD-BY",
    "isShort": false,
-   "views": 25063,
+   "views": 25366,
    "description": "Your AI model assigns the wrong severity to a production incident. The alert fires. The on-call gets paged. And the JSON it returns doesn’t match the schema your downstream system expects. That’s not a prompting problem. That’s a fine-tuning problem.\n\nIn this video, I walk through exactly how LoRA works,  the actual math and how to go from a JSONL training file to a deployed API endpoint using Cru"
   },
   {
@@ -4094,7 +4382,7 @@
    "published": "2026-11-18T05:21:14+00:00",
    "url": "https://www.youtube.com/watch?v=USiUp4kF3yE",
    "isShort": false,
-   "views": 80518,
+   "views": 80765,
    "description": "Avail these courses for 399 rs INR or 9.99$. Offer available for 2 days.\n\nAI Governance Bootcamp: Build Secure AI Systems\nhttps://www.udemy.com/course/ai-governance-bootcamp-build-secure-ai-systems/?couponCode=AIBEST\n\n\nAI Forward Deployed Engineer (FDE) Bootcamp\nhttps://www.udemy.com/course/ai-forward-deployed-engineer-fde-bootcamp/?couponCode=AIBEST\n\nChatGPT & OpenAI Masterclass 2027: Work, Codex"
   },
   {
@@ -4106,7 +4394,7 @@
    "published": "2026-11-17T20:11:18+00:00",
    "url": "https://www.youtube.com/watch?v=JePtqPwfD6M",
    "isShort": false,
-   "views": 149202,
+   "views": 149368,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about\n💎 Get all course resources 100% free: https://skool.com/maker-zero/about\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build "
   },
   {
@@ -4154,7 +4442,7 @@
    "published": "2026-11-17T15:17:00+00:00",
    "url": "https://www.youtube.com/watch?v=HebScUFYFQA",
    "isShort": false,
-   "views": 24656,
+   "views": 24664,
    "description": "Try JetBrains Junie Lite: https://jb.gg/6x6t8a\n\nControversy on NVIDIA CEO Jensen Huang, Alice Huang, and MegaSpeed. Making the US and China tension on AI and NVIDIA chips even more precarious as we look at Mega Speed's financial potential ties to Alibaba and how subsidiary and holding companies were used to move money around. Investigation on going from both US and Singapore as more information co"
   },
   {
@@ -4166,7 +4454,7 @@
    "published": "2026-11-17T12:46:24+00:00",
    "url": "https://www.youtube.com/watch?v=gl2U4fGTr6g",
    "isShort": false,
-   "views": 228709,
+   "views": 228795,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf\nhttps://openai.com/index/building-scientific-understanding-with-academic-communities/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarz"
   },
   {
@@ -4202,7 +4490,7 @@
    "published": "2026-11-17T02:00:10+00:00",
    "url": "https://www.youtube.com/shorts/vFDFBmuYQF4",
    "isShort": true,
-   "views": 7075,
+   "views": 7109,
    "description": "Is Claude Opus nerfed? We analyze recent developer reports of degraded reasoning to determine if Anthropic actually changed the model.\n\nRecent community speculation suggests a potential decline in Claude reasoning capabilities before tool calls. We examine the evidence by comparing individual developer observations against broader dataset trends. This breakdown is for engineers who want to underst"
   },
   {
@@ -4226,7 +4514,7 @@
    "published": "2026-11-16T22:21:02+00:00",
    "url": "https://www.youtube.com/watch?v=kM7lnhS_uE8",
    "isShort": false,
-   "views": 307915,
+   "views": 308216,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about\n💎 Get all course resources 100% free: https://skool.com/maker-zero/about\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build "
   },
   {
@@ -4238,7 +4526,7 @@
    "published": "2026-11-16T20:18:59+00:00",
    "url": "https://www.youtube.com/watch?v=ytmawkPTP24",
    "isShort": false,
-   "views": 2496786,
+   "views": 2499709,
    "description": "OpenRouter gives you one API for every AI model that routes and governs every request, so your AI is better, faster, and cheaper. Try it free: https://openrouter.ai/?utm_source=fireship&utm_medium=video&utm_campaign=2026-11_dev-sponsorships&utm_content=description\n\nMicrosoft took down Exchange Online for roughly 36 hours with a routine network capacity upgrade, so let’s break down what actually fa"
   },
   {
@@ -4262,7 +4550,7 @@
    "published": "2026-11-16T16:42:43+00:00",
    "url": "https://www.youtube.com/watch?v=EMysvWtyK0o",
    "isShort": false,
-   "views": 35880,
+   "views": 35936,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about\n💎 Get all course resources 100% free: https://skool.com/maker-zero/about\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build "
   },
   {
@@ -4310,7 +4598,7 @@
    "published": "2026-11-16T13:31:42+00:00",
    "url": "https://www.youtube.com/watch?v=r_DQsfnmts8",
    "isShort": false,
-   "views": 128376,
+   "views": 129343,
    "description": "https://100xdevs.com is the only OFFICIAL website to purchase our cohorts.\n\nCheckouts the game here: https://sunstate.100xdevs.com/\n\nIn this video, I try to vibe code a mini version of GTA 6 in just 2 hours!\n\nThe challenge is simple: build a tiny, 1/1000th version of GTA using AI-powered vibe coding and see how much of the GTA experience we can recreate in just two hours.\n\nFrom building the game t"
   },
   {
@@ -4382,7 +4670,7 @@
    "published": "2026-11-16T02:00:17+00:00",
    "url": "https://www.youtube.com/shorts/d4lU5dr5bF4",
    "isShort": true,
-   "views": 10834,
+   "views": 10850,
    "description": "Learn the technical difference between skills and sub-agents to improve your AI engineering architecture. Master how to structure your agents for better task execution.\n\nThis breakdown covers the distinction between skills and sub-agents, a common interview question for AI developers. We define these concepts across three levels, moving from basic definitions to advanced implementation strategies."
   },
   {
@@ -4418,7 +4706,7 @@
    "published": "2026-11-15T16:16:59+00:00",
    "url": "https://www.youtube.com/watch?v=A9ubp50hb48",
    "isShort": false,
-   "views": 19367,
+   "views": 19429,
    "description": "Most of us picture a payment as a single API call. Money leaves the buyer, money reaches your account, done. It isn't. Behind that one Pay button is a distributed system of banks, card networks, retries, timeouts and asynchronous events. \n\nIn this video I build a complete payment system on PayPal, checkout, subscriptions and webhooks, and then deliberately break it, because the happy path tells yo"
   },
   {
@@ -4478,7 +4766,7 @@
    "published": "2026-11-14T18:30:45+00:00",
    "url": "https://www.youtube.com/watch?v=Pyl5yyT7h-g",
    "isShort": false,
-   "views": 532714,
+   "views": 538382,
    "description": "🔥 AI media resources: https://higgsfield.ai/s/IkgpSM\n💎 Get all course resources 100% free: https://go.nicksaraev.com/highest-paying-careers\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build systems that genera"
   },
   {
@@ -4526,7 +4814,7 @@
    "published": "2026-11-14T08:40:55+00:00",
    "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
    "isShort": false,
-   "views": 59908,
+   "views": 60014,
    "description": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it. Hope you Fellow Scholars enjoy it! Thank you so much for the amazing musicians for their help!\n- Vocals: Carolina Padrón\n- Drums: Federico Gucciardo\n- Bass: Phil Gonnand\n- Saxophone: Dima Faustov\n- Guitar: Jens Ambrosch\n- Guitar: Dr. Károly Zsolnai-Fehér\n\nIf you wish to play a cover, "
   },
   {
@@ -4574,7 +4862,7 @@
    "published": "2026-11-13T18:40:52+00:00",
    "url": "https://www.youtube.com/watch?v=tFau550Piy4",
    "isShort": false,
-   "views": 146149,
+   "views": 146198,
    "description": "Microsoft Outlook went down on November 12, along with parts of Teams, Copilot, SharePoint and other Microsoft 365 services. Microsoft said servers were dropping out of service, pushing extra load onto the rest. Some came back online, then went unresponsive again. In this video we break down why that happens: how a cascading failure starts, why the usual safety mechanisms can fall short, and why r"
   },
   {
@@ -4586,7 +4874,7 @@
    "published": "2026-11-13T17:54:34+00:00",
    "url": "https://www.youtube.com/watch?v=cmBD5u7F5zQ",
    "isShort": false,
-   "views": 176830,
+   "views": 179958,
    "description": "Try Verda Inference today: frontier open models like Kimi K3.1 Pro and Deepseek V4.1 through one OpenAI-compatible API. Switch in three lines: base URL, API key, model ID. \n\nUse Code CALEB-75 and get 75% off your 1st top-up (up to $75)\nhttps://verda.com/inference?utm_source=cwc&utm_medium=sponsorship&utm_campaign=bundle_h2_2026&utm_content=jepa\n\nJEPA uses latent space representation as a target to"
   },
   {
@@ -4706,7 +4994,7 @@
    "published": "2026-11-12T21:17:10+00:00",
    "url": "https://www.youtube.com/watch?v=SOwUWPtXQ9I",
    "isShort": false,
-   "views": 2429427,
+   "views": 2429792,
    "description": "Manufact is the easiest way to build and deploy your MCP. Get $100 in free credits: https://manufact.com/fireship\n\nJensen Huang just resigned as Nvidia’s CEO four days after admitting to an affair with a suspected Chinese spy whose tiny Singapore company bought $4.8 billion of Nvidia GPUs. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev"
   },
   {
@@ -4718,7 +5006,7 @@
    "published": "2026-11-12T20:50:54+00:00",
    "url": "https://www.youtube.com/watch?v=PvhjesKPASs",
    "isShort": false,
-   "views": 131096,
+   "views": 131130,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/jensen-just-popped\n💎 Get all course resources 100% free: https://go.nicksaraev.com/jensen-just-popped-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain"
   },
   {
@@ -4790,7 +5078,7 @@
    "published": "2026-11-12T13:41:41+00:00",
    "url": "https://www.youtube.com/watch?v=gPNiuyYirfw",
    "isShort": false,
-   "views": 326319,
+   "views": 326435,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The DeepMind paper AlphaProof Code is available here:\nhttps://deepmind.google/blog/introducing-alphaproof-code/\nhttps://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Gal"
   },
   {
@@ -4934,7 +5222,7 @@
    "published": "2026-11-11T20:35:24+00:00",
    "url": "https://www.youtube.com/watch?v=wpFw66kKixU",
    "isShort": false,
-   "views": 188879,
+   "views": 189146,
    "description": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/threw-1000-fable\n💎 Get all course resources 100% free: https://go.nicksaraev.com/threw-1000-fable-maker-zero\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain Eng"
   },
   {
@@ -4970,7 +5258,7 @@
    "published": "2026-11-11T16:10:58+00:00",
    "url": "https://www.youtube.com/watch?v=icK1JRoEb2E",
    "isShort": false,
-   "views": 59033,
+   "views": 59053,
    "description": "Megaspeed, a Singapore-based Nvidia cloud partner, reportedly imported at least $4.6 billion of Nvidia hardware, including more than 136,000 GPUs, in under three years (Bloomberg). Authorities are investigating whether it helped Chinese companies access chips that cannot be exported to China; Nvidia says its inspections found no evidence of that.\n\nWe use the case to explain how AI infrastructure a"
   },
   {
@@ -5018,7 +5306,7 @@
    "published": "2026-11-11T13:00:37+00:00",
    "url": "https://www.youtube.com/watch?v=QcuoOgv2LI0",
    "isShort": false,
-   "views": 185506,
+   "views": 187164,
    "description": "In this video, Harkirat gives you almost 10 project ideas in the AI niche to build from scratc. \n\nhttps://100xdevs.com is the only OFFICIAL website to purchase our cohorts.\n\n📚 𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹𝘀/𝗥𝗲𝗳𝗲𝗿𝗲𝗻𝗰𝗲𝘀:\nLive Link → \nGitHub Repository (give it a star ⭐) → \n\n🔗 𝗟𝗶𝗻𝗸𝘀:\nCohort → https://100xdevs.com\nTwitter → https://twitter.com/kirat_tw\nLinkedin → https://linkedin.com/in/kirat-li\nInstagram → https://www.in"
   },
   {
@@ -5066,7 +5354,7 @@
    "published": "2026-11-11T08:58:57+00:00",
    "url": "https://www.youtube.com/watch?v=8ZLhSNvG2aY",
    "isShort": false,
-   "views": 53959,
+   "views": 53983,
    "description": "Micro Center is THE AI Destination: https://micro.center/ef37f4 \nCheck out Micro Center's Newest Austin, Texas Store: https://micro.center/2539b0 \nShop Micro Center's Tech Deals: https://micro.center/f8d310 \nVisit Micro Center News: https://micro.center/f0d341\n\nAnthropic's new Fable 5.2 scores huge jump in robotics (Robo Dojo) in simulation showing potential downstream use cases for how useful LLM"
   },
   {
@@ -5138,7 +5426,7 @@
    "published": "2026-11-10T23:11:36+00:00",
    "url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
    "isShort": false,
-   "views": 258466,
+   "views": 258773,
    "description": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video, but let’s explore everything from how fast AI is accelerating AI, five benchmarks few others will talk about, why Simple Bench got saturated but meta-simple bench might not have, Internal model 4, remote labour automation a"
   },
   {
@@ -5282,7 +5570,7 @@
    "published": "2026-11-10T11:30:04+00:00",
    "url": "https://www.youtube.com/shorts/G-2GzcpXaj4",
    "isShort": true,
-   "views": 110284,
+   "views": 111699,
    "description": ""
   },
   {
@@ -5294,7 +5582,7 @@
    "published": "2026-11-10T10:15:57+00:00",
    "url": "https://www.youtube.com/watch?v=vug73goPJaM",
    "isShort": false,
-   "views": 195624,
+   "views": 195722,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The papers and sources are available here:\nMirrorCode: https://arxiv.org/abs/2606.30182\nREMEND: https://huggingface.co/udiboy1209/REMEND\nWebUI-95: https://tommasocalo.github.io/papers/26-webui95-chiea.pdf\nPhotocraft: https://github.com/storytold/photocraft\n\n🙏 We would like to thank our generous Patreon supporter"
   },
   {
@@ -5474,7 +5762,7 @@
    "published": "2026-11-07T19:00:44+00:00",
    "url": "https://www.youtube.com/watch?v=IfiTVZS-dhk",
    "isShort": false,
-   "views": 84694,
+   "views": 84727,
    "description": "Dex is a free AI talent agent for senior engineers. Tell it what you want next and get a short list of roles at top startups: https://meetdex.link/caleb-1\n\nAI infrastructure companies like CoreWeave, IREN, Nebius, and Cipher Mining are crashing in valuation. Hyperscalers like Microsoft, Google, and Meta on the other hand are still insulated from the falling valuation compared to neoclouds that str"
   },
   {
@@ -5486,7 +5774,7 @@
    "published": "2026-11-07T17:44:40+00:00",
    "url": "https://www.youtube.com/watch?v=9-QCQX9DYEs",
    "isShort": false,
-   "views": 2281417,
+   "views": 2290702,
    "description": "Diwali offers is live on our Data Science and Data Analytics courses. If you are looking to upskill and enroll in any of these courses, use the links below:\n\nData Science: https://goharry.in/ds\nData Analytics: https://goharry.in/da\nContent Creator Bootcamp: https://goharry.in/ccb\n\nTimeStamps:\n00:00 - Introduction\n01:27 - Where it all started\n03:55 - The Exploding Cost of Training AI Models\n05:45 -"
   },
   {
@@ -5510,7 +5798,7 @@
    "published": "2026-11-07T17:02:19+00:00",
    "url": "https://www.youtube.com/shorts/ToXnsh_KlNs",
    "isShort": true,
-   "views": 113854,
+   "views": 114234,
    "description": ""
   },
   {
@@ -5558,7 +5846,7 @@
    "published": "2026-11-07T03:56:43+00:00",
    "url": "https://www.youtube.com/watch?v=7cFV4oDfwIc",
    "isShort": false,
-   "views": 52163,
+   "views": 52200,
    "description": "The Exponential Time Hypothesis has been broken by a new AI algorithm. OpenAI's model just challenged decades of CS theory.\n\nFor years, computer scientists operated under the assumption that specific computational problems were inherently time-consuming. This belief served as a foundation for much of modern research. In October 2026, an OpenAI model produced a new algorithm that shifts our underst"
   },
   {
@@ -5594,7 +5882,7 @@
    "published": "2026-11-06T18:38:29+00:00",
    "url": "https://www.youtube.com/shorts/vfNrPcS6pxg",
    "isShort": true,
-   "views": 145420,
+   "views": 145659,
    "description": ""
   },
   {
@@ -5810,7 +6098,7 @@
    "published": "2026-11-05T13:30:02+00:00",
    "url": "https://www.youtube.com/watch?v=PzK-XYKyn30",
    "isShort": false,
-   "views": 78729,
+   "views": 78760,
    "description": "https://100xdevs.com is the only OFFICIAL website to purchase our cohorts.\n\nI break down how North Korea's TraderTraitor group got in, how one EIP-7702 signature let them drain Binance's hot wallet for hours, where AI tools fit in, and how Binance is covering the hole.\n\n00:00 Binance's $6B hack\n00:38 The compromise: engineer #1's laptop\n01:15 The fake job interview\n02:18 Social engineering attacks"
   },
   {
@@ -5858,7 +6146,7 @@
    "published": "2026-11-05T04:11:15+00:00",
    "url": "https://www.youtube.com/shorts/eynDCMF5Wmc",
    "isShort": true,
-   "views": 4161,
+   "views": 4188,
    "description": "On October 29, attackers compromised the company that supplied Polymarket’s website-monitoring code and swapped it for a version built to steal. Code that was only supposed to measure how fast the page loaded ended up using the trading software already on the page: selling users’ bets and moving money out of their wallets.\n\nThe lesson for developers: review what outside code can access and do, not"
   },
   {
@@ -5918,7 +6206,7 @@
    "published": "2026-11-04T14:05:53+00:00",
    "url": "https://www.youtube.com/shorts/JZB-7qwHizo",
    "isShort": true,
-   "views": 132158,
+   "views": 132534,
    "description": ""
   },
   {
@@ -5990,7 +6278,7 @@
    "published": "2026-11-04T00:08:54+00:00",
    "url": "https://www.youtube.com/watch?v=77hHgDkbtLI",
    "isShort": false,
-   "views": 151089,
+   "views": 151456,
    "description": "Try DataImpulse now https://dataimpulse.com/?utm_source=youtube&utm_medium=video&utm_campaign=calebwritescode\n\nWeight-space programming is an emerging idea where LLM can read and write neural networks to detect and fix the model for improved capabilities. Astra was able to perform fairly magical things where it knew just by looking at the model's weights what it was trained to do, and where to edi"
   },
   {
@@ -6134,7 +6422,7 @@
    "published": "2026-11-02T17:56:19+00:00",
    "url": "https://www.youtube.com/shorts/WwjqENPaNQ0",
    "isShort": true,
-   "views": 529926,
+   "views": 534719,
    "description": ""
   },
   {
@@ -6146,7 +6434,7 @@
    "published": "2026-11-02T17:02:16+00:00",
    "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY",
    "isShort": false,
-   "views": 154559,
+   "views": 154742,
    "description": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they would release models they can’t control, with behavior they cannot verify, to Gemini 4 Carbon bursting onto the scene, some Amodei rationalization, de-tokenization and more…\n\n\nAI Insiders ($9!): https://www.patreon.com/AIE"
   },
   {
@@ -6230,7 +6518,7 @@
    "published": "2026-11-02T04:30:37+00:00",
    "url": "https://www.youtube.com/shorts/kzAuemjQpJA",
    "isShort": true,
-   "views": 123960,
+   "views": 124158,
    "description": ""
   },
   {
@@ -6254,7 +6542,7 @@
    "published": "2026-11-01T15:29:57+00:00",
    "url": "https://www.youtube.com/shorts/bR_OKOBGCHI",
    "isShort": true,
-   "views": 199012,
+   "views": 199440,
    "description": ""
   },
   {
@@ -6290,7 +6578,7 @@
    "published": "2026-11-01T10:19:34+00:00",
    "url": "https://www.youtube.com/shorts/Wg0WNfb5TfE",
    "isShort": true,
-   "views": 309705,
+   "views": 310143,
    "description": ""
   },
   {
@@ -6302,7 +6590,7 @@
    "published": "2026-11-01T05:07:13+00:00",
    "url": "https://www.youtube.com/shorts/FIpGRH8vdos",
    "isShort": true,
-   "views": 122675,
+   "views": 122838,
    "description": ""
   },
   {
@@ -6422,7 +6710,7 @@
    "published": "2026-10-30T15:25:24+00:00",
    "url": "https://www.youtube.com/watch?v=s48xeUP_2qI",
    "isShort": false,
-   "views": 308730,
+   "views": 310392,
    "description": "Invite code: LNWP9U\nInvite link: https://studio.tripo3d.ai/home?invite_code=LNWP9U&utm_source=YouTube&utm_medium=kol&utm_campaign=kol_CalebWritesCode\n\nCUDA explained from the first principles perspective. Ever NVIDIA worked on making their GPUs programmable for downstream use cases, AI/ML, graphics, quantum, and other industries have relied on CUDA to accelerate their work. And central to that is "
   },
   {
@@ -6590,7 +6878,7 @@
    "published": "2026-10-29T13:52:45+00:00",
    "url": "https://www.youtube.com/watch?v=5uHwUAtrSHM",
    "isShort": false,
-   "views": 188382,
+   "views": 188522,
    "description": "https://100xdevs.com is the only OFFICIAL website to purchase our cohorts.\n\nI break down what the email actually says, what the offer is worth, why I had a Microsoft offer on campus day zero and what's changed since, and what this means for engineers at Microsoft, in big tech, and anyone thinking about getting into software right now.\n\n\n00:00 Microsoft's voluntary exit offer\n01:07 What the email a"
   },
   {
@@ -6878,7 +7166,7 @@
    "published": "2026-10-27T19:59:02+00:00",
    "url": "https://www.youtube.com/watch?v=bi2np7qc3Lw",
    "isShort": false,
-   "views": 60041,
+   "views": 60232,
    "description": "New model Kimi K3.1 is reaching frontier capabilities in Artificial Analysis aggregate benchmark. The model remains the same architecture as the previous K3 model at 2.8T parameters which puts a huge strain on GPU and compute since inference providers need to work hard to make this work.\n\n#ai #artificialintelligence #llm \nFollow me:\nX: https://x.com/calebfoundry\nLinkedIn: https://www.linkedin.com/"
   },
   {
@@ -7154,7 +7442,7 @@
    "published": "2026-10-26T13:52:07+00:00",
    "url": "https://www.youtube.com/watch?v=1dkz-2u99U8",
    "isShort": false,
-   "views": 103230,
+   "views": 103239,
    "description": "https://100xdevs.com is the only OFFICIAL website to purchase our cohorts.\n\nRailway and OpenCode both got breached days apart, through the same\nattack vector. The attackers weren't after user data — they were after\nAI provider API keys, and the reason why is the interesting part.\n\nThis is what a distillation attack actually is, why the labs ban it,\nand why it's worth auditing your own systems befo"
   },
   {
@@ -7658,7 +7946,7 @@
    "published": "2026-10-23T04:17:50+00:00",
    "url": "https://www.youtube.com/watch?v=6VmA4x1lh1M",
    "isShort": false,
-   "views": 226936,
+   "views": 227020,
    "description": "Bluehost: https://www.bluehost.com/ai-gateway?utm_source=influencer&utm_medium=youtube&utm_campaign=jev&utm_content=Caleb_Writes_Code&channelid=P99C46097236S651N0B3003A151D115E0000V107\n\nPHP2Shell is a big vulnerability found with CVE classification of 9.2 right now taking over the Internet as we peak. PHP is what holds more than 70% of the websites and this is a pretty big deal as AI continues to "
   },
   {
@@ -7790,7 +8078,7 @@
    "published": "2026-10-22T03:10:23+00:00",
    "url": "https://www.youtube.com/watch?v=0SVpmARc90o",
    "isShort": false,
-   "views": 256958,
+   "views": 258633,
    "description": "FireCrawl: https://firecrawl.link/caleb-writes-code\n\nWhy RL doesn't scale and is difficult to set up. Reinforcement Learning has been helping LLMs improve capabilities in post training beyond what we could expect from these systems. And it is growingly becoming more important in robotics, gaming and simulation but where are the bottlenecks and challenges that still exist? What about RL makes it so"
   },
   {
@@ -8078,7 +8366,7 @@
    "published": "2026-10-19T14:32:30+00:00",
    "url": "https://www.youtube.com/watch?v=bGzmzkX4Kqk",
    "isShort": false,
-   "views": 351321,
+   "views": 351712,
    "description": "What if you could accept online payments without relying on a traditional payment gateway?\n\nIn this video, harkirat break down how traditional payment gateways like Razorpay and Stripe work, why they involve fees and regulatory requirements, and how UPIP uses UPI payment notifications to create an alternative payment workflow.\n\nWe’ll also explore the system architecture, how payment verification w"
   },
   {
@@ -8128,66 +8416,6 @@
    "isShort": false,
    "views": 260860,
    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 Gemini 4 Argon + report are available here:\nhttps://deepmind.google/models/model-cards/gemini-4-argon/\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf\n\nSources:\nhttps://x.com/thebuggeddev/status/2110241991233790456\nhttps://x.com/vib3coded/status/2110136719827747181\nhttps://x.com/En"
-  },
-  {
-   "id": "wJu9-KDM41o",
-   "channel": "Nick Saraev",
-   "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
-   "lang": "en",
-   "title": "Anthropic Just Announced the End of Capitalism.",
-   "published": "2026-10-19T01:08:27+00:00",
-   "url": "https://www.youtube.com/watch?v=wJu9-KDM41o",
-   "isShort": false,
-   "views": 126529,
-   "description": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about\n💎 Get all course resources 100% free: https://skool.com/maker-zero/about\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build "
-  },
-  {
-   "id": "m-B3jIMMmUE",
-   "channel": "Theo - t3.gg",
-   "channelId": "UCbRP3c757lWg9M-U7TyEkXA",
-   "lang": "en",
-   "title": "Your prompts kinda suck",
-   "published": "2026-10-18T23:57:04+00:00",
-   "url": "https://www.youtube.com/watch?v=m-B3jIMMmUE",
-   "isShort": false,
-   "views": 261201,
-   "description": "Most of the features engineers are making, are just prompts, and you can make your life way easier by prompting better\n\nThank you Macroscope for sponsoring! Check them out at: https://soydev.link/macroscope\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #p"
-  },
-  {
-   "id": "mSOAIckOvy8",
-   "channel": "Codebasics",
-   "channelId": "UCh9nVJoWXmFb7sLApWGcLPQ",
-   "lang": "en",
-   "title": "8 skills every AI PM needs to get hired in 2027",
-   "published": "2026-10-18T20:21:04+00:00",
-   "url": "https://www.youtube.com/watch?v=mSOAIckOvy8",
-   "isShort": false,
-   "views": 13278,
-   "description": "AI PM job descriptions list twenty requirements, and no two seem to match. \n\nIn this live session, we will narrow it down to the 8 skills that matter in 2027, showing how they apply in real roles, how hiring managers test them, and how you can start building them today.\n\nMeet the Panel:\n\nKarandeep Singh Grover: https://www.linkedin.com/in/groverkds/\nAakash Pardeshi: https://www.linkedin.com/in/van"
-  },
-  {
-   "id": "LP7bfT4vOlo",
-   "channel": "Nick Saraev",
-   "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
-   "lang": "en",
-   "title": "The NEW Way to Build a Second Brain w/ Claude (2027)",
-   "published": "2026-10-18T15:21:27+00:00",
-   "url": "https://www.youtube.com/watch?v=LP7bfT4vOlo",
-   "isShort": false,
-   "views": 174792,
-   "description": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about\n💎 Get all course resources 100% free: https://skool.com/maker-zero/about\n➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain English: I help people build "
-  },
-  {
-   "id": "4b6KpFN7Rio",
-   "channel": "IBM Technology",
-   "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
-   "lang": "en",
-   "title": "The AI Memory Wall: Why LLMs & AI Accelerators Hit a Bottleneck",
-   "published": "2026-10-18T11:00:00+00:00",
-   "url": "https://www.youtube.com/watch?v=4b6KpFN7Rio",
-   "isShort": false,
-   "views": 49454,
-   "description": "Learn more about the Memory Wall here → https://ibm.biz/~NjOWdJHJy\n\nMore GPU compute doesn't always mean faster AI models.\n Kaoutar El Maghraoui explains the memory wall, arithmetic intensity, and why LLM inference can become memory-bound or compute-bound.Learn how memory bandwidth, batching, and the roofline model impact AI performance.\n\n00:00 Why Faster Chips Don’t Always Make AI Workloads Faste"
   }
  ]
 }
