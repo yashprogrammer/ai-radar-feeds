@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T06:44:54+00:00",
+ "fetchedAt": "2026-12-24T06:57:17+00:00",
  "channels": [
   {
    "name": "Fireship",
@@ -153,8 +153,8 @@
   },
   {
    "channel": "ByteMonk",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Caleb Writes Code",
@@ -163,13 +163,13 @@
   },
   {
    "channel": "Cole Medin",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "AI Engineer",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "IBM Technology",
@@ -178,23 +178,23 @@
   },
   {
    "channel": "Y Combinator",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Nick Saraev",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Matthew Berman",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "AI Explained",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "channel": "Sam Witteveen",
@@ -203,13 +203,13 @@
   },
   {
    "channel": "Theo - t3.gg",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Two Minute Papers",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harkirat Singh",
@@ -223,8 +223,8 @@
   },
   {
    "channel": "Codebasics",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Krish Naik",
@@ -233,6 +233,18 @@
   }
  ],
  "videos": [
+  {
+   "id": "SOfSwa44Bgk",
+   "channel": "ByteMonk",
+   "channelId": "UCzCsyvyrq38R6TnztEzOmgg",
+   "lang": "en",
+   "title": "What Is an Agent Harness? How AI Agents Actually Work",
+   "published": "2026-12-24T04:30:25+00:00",
+   "url": "https://www.youtube.com/watch?v=SOfSwa44Bgk",
+   "isShort": false,
+   "views": 1828,
+   "description": "Sponsored by OpenAI: Start building with Astra 6.3 here: https://openai.com/index/introducing-gpt-6-3-astra/\n\nA SQL query was taking about 10 seconds. I asked GPT 6.3 Astra to figure out why, and it brought the query down to 16 milliseconds. But how do I know it did not break something? The answer is not the model. It is the harness around it.\n\nWhen Google ran the same model with a simple agent se"
+  },
   {
    "id": "hRxiGOsOunE",
    "channel": "Codebasics",
@@ -362,7 +374,7 @@
    "published": "2026-12-21T20:42:06+00:00",
    "url": "https://www.youtube.com/watch?v=LUknbl8bMIQ",
    "isShort": false,
-   "views": 3237,
+   "views": 8324,
    "description": "A lot of AI agents pass every eval and still leave customers frustrated, because most evals grade one response at a time. The customer has to repeat themselves, correct the agent, or give up and find what they wanted on the site themselves, and every single turn still scores great.\n\nSo I show you how to evaluate the agent experience, the whole conversation, with a skill you can give Claude Code or"
   },
   {
@@ -472,6 +484,18 @@
    "isShort": false,
    "views": 195074,
    "description": "Learn more about AI Agents here → https://ibm.biz/~354SS6HyY\n\nWhat's next for AI in 2027? Martin Keen and Aaron Baughman explore eight AI predictions spanning AI-native architecture, continual learning, long-horizon agents, and autonomous scientific discovery. Learn how these emerging trends could reshape AI systems, software, and human-AI collaboration.\n\n00:00 – Explore the Biggest AI Trends for "
+  },
+  {
+   "id": "iWn6OTUsS28",
+   "channel": "ByteMonk",
+   "channelId": "UCzCsyvyrq38R6TnztEzOmgg",
+   "lang": "en",
+   "title": "How Do You Restore a 100 TB Database in Seconds?",
+   "published": "2026-12-21T05:30:12+00:00",
+   "url": "https://www.youtube.com/watch?v=iWn6OTUsS28",
+   "isShort": false,
+   "views": 40760,
+   "description": "Try Neon → https://neon.plug.dev/RVs9Djn\nNeon is a serverless backend platform for apps and agents, built around Postgres with Auth, Storage, Functions, Realtime, and an AI Gateway. \n\nRestoring a 100 TB database in seconds requires understanding how specific recovery architectures handle massive data volumes. Learn the mechanics of speed between deletion and restoration.\n\nThis video explains the t"
   },
   {
    "id": "_4QZbz_W0_g",
@@ -686,7 +710,7 @@
    "published": "2026-12-18T16:14:34+00:00",
    "url": "https://www.youtube.com/watch?v=y8nmX6CG4CM",
    "isShort": false,
-   "views": 15444,
+   "views": 16227,
    "description": "Everyone is saying most skills aren't worth learning now with how fast AI is moving. \n\nSo here are my four big bets for AI in 2027 and the skills I think are actually worth your time for each one: software factories, one orchestrator agent you work through all day, agents that drive your entire computer, and why frontier models are going to keep their lead (I really hope I'm wrong on that one!).\n\n"
   },
   {
@@ -782,7 +806,7 @@
    "published": "2026-12-17T18:39:07+00:00",
    "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
    "isShort": false,
-   "views": 341603,
+   "views": 361283,
    "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating…\n\n80k Hours: https://www.youtube.com/@eightythousandhours\n\nExclusive Patreon Vids ($9!): "
   },
   {
@@ -794,7 +818,7 @@
    "published": "2026-12-17T14:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
    "isShort": false,
-   "views": 14046,
+   "views": 17987,
    "description": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and voice not"
   },
   {
@@ -878,7 +902,7 @@
    "published": "2026-12-17T06:09:49+00:00",
    "url": "https://www.youtube.com/watch?v=IVfBkdpDCSQ",
    "isShort": false,
-   "views": 76006,
+   "views": 89373,
    "description": "Check out Arcade Security here → https://arcade.dev.plug.dev/2e4fYfh\n\nA few weeks ago, Microsoft Outlook went down for almost a full day. Then this past weekend, a major Azure storage outage hit, and hours after recovery, another outage followed. IndiGo canceled nearly 300 flights and more than 51,000 passengers were affected. These were three very different engineering failures. So why did they s"
   },
   {
@@ -902,7 +926,7 @@
    "published": "2026-12-17T01:00:10+00:00",
    "url": "https://www.youtube.com/watch?v=PZLC3WKuvK8",
    "isShort": false,
-   "views": 8206,
+   "views": 8441,
    "description": "Get started with Eney: https://bit.ly/Eney_ColeMedin3\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nIf coding agents are so powerful, why is it still so hard to actually finish an application? You can spend a weekend building something you’re exc"
   },
   {
@@ -938,7 +962,7 @@
    "published": "2026-12-16T20:00:29+00:00",
    "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
    "isShort": false,
-   "views": 13666,
+   "views": 15417,
    "description": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across repositori"
   },
   {
@@ -986,7 +1010,7 @@
    "published": "2026-12-16T14:56:28+00:00",
    "url": "https://www.youtube.com/shorts/iUk8zzzqHkU",
    "isShort": true,
-   "views": 1999,
+   "views": 2089,
    "description": "You should never be using the same model for all of your AI coding anymore. In my testing, a big frontier model planning and reviewing with an open model like GLM writing the code came out about four times cheaper with basically the same results.\n\nTirion, a new free coding agent from Sonar, makes mixing models really easy. You can bring your own models from 31 providers (API keys, local models, or"
   },
   {
@@ -1010,7 +1034,7 @@
    "published": "2026-12-16T14:00:25+00:00",
    "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
    "isShort": false,
-   "views": 9007,
+   "views": 9937,
    "description": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend.\n\nSpeaker info:\n- https://ai.e"
   },
   {
@@ -1082,7 +1106,7 @@
    "published": "2026-12-15T22:23:26+00:00",
    "url": "https://www.youtube.com/watch?v=doT2Ngir3KA",
    "isShort": false,
-   "views": 9873,
+   "views": 10021,
    "description": "Evals are just unit tests for your agents. That's the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing.\n\n(Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every once and a while for a split second!)\n\nThe real signal is what happens in production, sometimes weeks "
   },
   {
@@ -1118,7 +1142,7 @@
    "published": "2026-12-15T20:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=bQp756z71R0",
    "isShort": false,
-   "views": 24007,
+   "views": 25991,
    "description": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human "
   },
   {
@@ -1154,7 +1178,7 @@
    "published": "2026-12-15T14:59:33+00:00",
    "url": "https://www.youtube.com/shorts/hPB0bepJ-pg",
    "isShort": true,
-   "views": 1733,
+   "views": 1757,
    "description": "Running my local agent crew on the ASUS ProArt P16, powered by NVIDIA RTX Spark. 176 GitHub issues in a day: about $6.60 through a cloud API vs about $0.24 in electricity.\n\nASUS ProArt P16: https://asus.click/h7607_cole_medin\nFull setup and results: https://github.com/coleam00/local-agent-crew\n\n#ad @ASUS sponsored this video and gifted me the laptop!"
   },
   {
@@ -1178,7 +1202,7 @@
    "published": "2026-12-15T14:00:21+00:00",
    "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
    "isShort": false,
-   "views": 22929,
+   "views": 24989,
    "description": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project’s PR quality while redu"
   },
   {
@@ -1334,7 +1358,7 @@
    "published": "2026-12-14T20:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
    "isShort": false,
-   "views": 45049,
+   "views": 49389,
    "description": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then take"
   },
   {
@@ -1370,7 +1394,7 @@
    "published": "2026-12-14T15:42:33+00:00",
    "url": "https://www.youtube.com/shorts/X0dchaShHMQ",
    "isShort": true,
-   "views": 2019,
+   "views": 2031,
    "description": "I leaked an API key live on stream once. With Databricks Unity Gateway, your whole team runs their coding agents through one governed path, whether that's Claude Code, Codex, GitHub Copilot, ChatGPT, Cursor or Gemini, with no provider API key on anyone's laptop.\n\nTry Databricks Unity Gateway: https://share.influsoft.com/Cole.YT\n\nThanks to Databricks for sponsoring this! #ad @databricksinc #Databri"
   },
   {
@@ -1406,7 +1430,7 @@
    "published": "2026-12-14T14:00:26+00:00",
    "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
    "isShort": false,
-   "views": 10936,
+   "views": 11528,
    "description": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects"
   },
   {
@@ -1478,7 +1502,7 @@
    "published": "2026-12-13T20:00:15+00:00",
    "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
    "isShort": false,
-   "views": 20719,
+   "views": 21254,
    "description": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and sa"
   },
   {
@@ -1514,7 +1538,7 @@
    "published": "2026-12-13T14:00:29+00:00",
    "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
    "isShort": false,
-   "views": 14378,
+   "views": 14874,
    "description": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructur"
   },
   {
@@ -1538,7 +1562,7 @@
    "published": "2026-12-12T20:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
    "isShort": false,
-   "views": 17663,
+   "views": 18275,
    "description": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, a"
   },
   {
@@ -1586,7 +1610,7 @@
    "published": "2026-12-12T14:00:33+00:00",
    "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
    "isShort": false,
-   "views": 17030,
+   "views": 17338,
    "description": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis i"
   },
   {
@@ -1610,7 +1634,7 @@
    "published": "2026-12-12T03:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=jskJNnvoRfk",
    "isShort": false,
-   "views": 19294,
+   "views": 20584,
    "description": "Data compression reduces file size by representing information more efficiently. Learn how a 10MB file becomes a 2MB zip file.\n\nThis video breaks down the technical logic behind file size reduction. We examine how algorithms analyze and store data for formats like TXT and JPEG, showing how redundancy is stripped away while maintaining content integrity. Understanding these principles helps enginee"
   },
   {
@@ -1658,7 +1682,7 @@
    "published": "2026-12-11T20:00:09+00:00",
    "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
    "isShort": false,
-   "views": 53897,
+   "views": 56001,
    "description": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis on solving th"
   },
   {
@@ -1694,7 +1718,7 @@
    "published": "2026-12-11T19:00:07+00:00",
    "url": "https://www.youtube.com/watch?v=TNUPV_hMCo0",
    "isShort": false,
-   "views": 23890,
+   "views": 25237,
    "description": "Get started with Claude Code on the Max plan:\nhttps://clau.de/ColeMedin\n\nI built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I've shared a lot of ideas for building one, but I've never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new pie"
   },
   {
@@ -1778,7 +1802,7 @@
    "published": "2026-12-11T14:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
    "isShort": false,
-   "views": 18646,
+   "views": 19531,
    "description": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping "
   },
   {
@@ -1826,7 +1850,7 @@
    "published": "2026-12-10T20:00:36+00:00",
    "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
    "isShort": false,
-   "views": 23612,
+   "views": 23983,
    "description": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an agent.\n\nSpeak"
   },
   {
@@ -1898,7 +1922,7 @@
    "published": "2026-12-10T14:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
    "isShort": false,
-   "views": 62597,
+   "views": 64733,
    "description": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incid"
   },
   {
@@ -1970,7 +1994,7 @@
    "published": "2026-12-10T01:00:06+00:00",
    "url": "https://www.youtube.com/watch?v=pswPMk4qqr4",
    "isShort": false,
-   "views": 18957,
+   "views": 19096,
    "description": "Anthropic plants fake keys to catch its own AI agents, and it's one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A honeytoken stops your agent the moment it touches a fake key, no matter how it got there!\n\nI'll also show you the hook and h"
   },
   {
@@ -2318,7 +2342,7 @@
    "published": "2026-12-07T23:43:04+00:00",
    "url": "https://www.youtube.com/watch?v=-K91f75tYjU",
    "isShort": false,
-   "views": 26046,
+   "views": 26176,
    "description": "With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Sonar's Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of "
   },
   {
@@ -2378,7 +2402,7 @@
    "published": "2026-12-07T15:40:40+00:00",
    "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
    "isShort": false,
-   "views": 145924,
+   "views": 146666,
    "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in"
   },
   {
@@ -2390,7 +2414,7 @@
    "published": "2026-12-07T15:30:19+00:00",
    "url": "https://www.youtube.com/watch?v=V8N_AJjWp94",
    "isShort": false,
-   "views": 33333,
+   "views": 34398,
    "description": "Amazon Ergo is a massive new AI coding model with extreme hardware requirements. We analyze the technical specs and deployment costs.\n\nThe smallest version of Ergo requires a 626GB download and a terabyte of GPU memory, making it a significant challenge for local infrastructure. This video breaks down the routing architecture via Amazon EC2 and the practical implementation of prefill with KV cache"
   },
   {
@@ -2702,7 +2726,7 @@
    "published": "2026-12-04T22:57:14+00:00",
    "url": "https://www.youtube.com/shorts/f2s7AwqAd3Y",
    "isShort": true,
-   "views": 1949,
+   "views": 1952,
    "description": "An AI agent reads far more tokens than you type to answer one short question. Dell Deskside Agentic AI runs the whole pipeline locally on the Dell Pro Precision, with no per-token cost once the hardware is in place.\n\nDell Deskside Agentic AI: https://creatorfolio.co/channel-ucmwvtlzirruyyvrkjdpn4pa\n\nSource: Signal65 and Futurum Group, \"The Economics of Agentic AI: Cost Advantages of Dell AI Factor"
   },
   {
@@ -2714,7 +2738,7 @@
    "published": "2026-12-04T22:56:13+00:00",
    "url": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
    "isShort": false,
-   "views": 15174,
+   "views": 15221,
    "description": "Best platform for production RAG across documents, tables, and images!\n#Ad #DellCollab @DellTechnologies\n\nThe best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first.\n\nYou start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstat"
   },
   {
@@ -2858,7 +2882,7 @@
    "published": "2026-12-04T02:45:10+00:00",
    "url": "https://www.youtube.com/shorts/jkOTji-9_ro",
    "isShort": true,
-   "views": 5890,
+   "views": 5967,
    "description": "Reports suggest a top lab has cracked RSA encryption. We examine the math behind these rumors and what they mean for security.\n\nRecent claims regarding RSA encryption being compromised have caused concern across the cybersecurity community. This video breaks down the technical reality, using prime factorization to show exactly how complex these systems are and why a breakthrough is significantly m"
   },
   {
@@ -3014,7 +3038,7 @@
    "published": "2026-12-03T02:50:36+00:00",
    "url": "https://www.youtube.com/watch?v=ohywCdMic6w",
    "isShort": false,
-   "views": 86144,
+   "views": 86852,
    "description": "RSA 2048 encryption is facing new scrutiny as AI models and quantum algorithms advance. We examine the reality of modern cryptographic security.\n\nShor's algorithm remains the primary threat to current RSA standards, theoretically enabling the decryption of long-standing digital security protocols. This video breaks down the technical basis for these concerns, including Elon Musk's recent commentar"
   },
   {
@@ -3050,7 +3074,7 @@
    "published": "2026-12-03T01:00:10+00:00",
    "url": "https://www.youtube.com/watch?v=KNaiEGPfzhc",
    "isShort": false,
-   "views": 18957,
+   "views": 19036,
    "description": "Get started with Eney: https://bit.ly/Eney_ColeMedin2\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n\"Your prompts should feel a little delusional.\" That's what a lot of people are saying about coding agents right now, and it's half right, which i"
   },
   {
@@ -3410,7 +3434,7 @@
    "published": "2026-11-30T16:34:02+00:00",
    "url": "https://www.youtube.com/watch?v=I2uKGtp57r8",
    "isShort": false,
-   "views": 51877,
+   "views": 52044,
    "description": "Open a Revolut Business account and get a $200 welcome bonus: https://get.revolut.com/Kjth/nn8ax572\n\nAnthropic just showed how they used Claude Code and their own AI software factory to migrate the most critical part of their infrastructure from Python to Rust. I break down why they needed a factory in the first place, how it works, and the lessons they learned, which apply no matter what you're b"
   },
   {
@@ -3494,7 +3518,7 @@
    "published": "2026-11-30T03:05:05+00:00",
    "url": "https://www.youtube.com/watch?v=0ruLMRFezcQ",
    "isShort": false,
-   "views": 36707,
+   "views": 37112,
    "description": "Discord infrastructure management shows how a single message scales to millions of users. Learn the systems handling massive delivery loads.\n\nScaling a real-time messaging platform requires precise engineering to handle the fan-out problem where one message triggers millions of deliveries. We examine the core challenges of maintaining low latency across massive servers and the architectural trade-"
   },
   {
@@ -3602,7 +3626,7 @@
    "published": "2026-11-29T05:27:58+00:00",
    "url": "https://www.youtube.com/watch?v=IsWEWB-Ownk",
    "isShort": false,
-   "views": 13900,
+   "views": 13954,
    "description": "My AI software factory takes an idea all the way from a rough request to working software running live, planning it, breaking it into pieces, building and checking every one, with me only stepping in where it really needs a human. On this stream I'm running it live on your ideas, and walking through how it works and what I've learned building it. It even built us a game to play along with!\n\nIf you"
   },
   {
@@ -3854,7 +3878,7 @@
    "published": "2026-11-26T15:12:38+00:00",
    "url": "https://www.youtube.com/watch?v=2F9aV96P1Ws",
    "isShort": false,
-   "views": 38978,
+   "views": 39683,
    "description": "P versus NP is the most significant open question in computer science. Learn how algorithmic complexity impacts digital security.\n\nThis video examines the fundamental challenge of P versus NP and why finding a solution remains elusive. We look at classic examples like subset sum to illustrate how checking a problem is often computationally trivial while finding the solution requires exponential ti"
   },
   {
@@ -4094,7 +4118,7 @@
    "published": "2026-11-24T17:06:17+00:00",
    "url": "https://www.youtube.com/watch?v=DnDoeB32TqI",
    "isShort": false,
-   "views": 14337,
+   "views": 14408,
    "description": "A major FAA system failure recently grounded thousands of flights across the United States. We break down the technical communication breakdown behind this massive air traffic control disruption.\n\nAir traffic control relies on complex, real-time coordination between ground systems and pilots in the sky. When these systems fail, the result is a cascade of cancellations that impacts national airspac"
   },
   {
@@ -4310,7 +4334,7 @@
    "published": "2026-11-22T17:12:15+00:00",
    "url": "https://www.youtube.com/watch?v=ge5gfniFEnk",
    "isShort": false,
-   "views": 30001,
+   "views": 30430,
    "description": "#ZapierPartner I use Zapier MCP + SDK to find my video ideas every week. Try it free: https://bit.ly/4yC0gbW\n\nYour CPU has RAM. Your GPU has VRAM. They are separate pools, they can’t directly see each other’s data, and moving data between them is often the slowest part of the whole job.\n\nNvidia’s RTX Spark chip changes this with 128GB of unified memory shared between CPU and GPU. That one architec"
   },
   {
@@ -4598,7 +4622,7 @@
    "published": "2026-11-19T20:03:10+00:00",
    "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
    "isShort": false,
-   "views": 162442,
+   "views": 163058,
    "description": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent RSI. And even all this isn’t quite the main story, is it? We now have data on what drives model improvement, how close AI is to automating AI, and whether, as Dario Amodei of Anth"
   },
   {
@@ -4838,7 +4862,7 @@
    "published": "2026-11-18T14:44:43+00:00",
    "url": "https://www.youtube.com/watch?v=Hvofe7uD-BY",
    "isShort": false,
-   "views": 25684,
+   "views": 26444,
    "description": "Your AI model assigns the wrong severity to a production incident. The alert fires. The on-call gets paged. And the JSON it returns doesn’t match the schema your downstream system expects. That’s not a prompting problem. That’s a fine-tuning problem.\n\nIn this video, I walk through exactly how LoRA works,  the actual math and how to go from a JSONL training file to a deployed API endpoint using Cru"
   },
   {
@@ -5210,7 +5234,7 @@
    "published": "2026-11-15T16:16:59+00:00",
    "url": "https://www.youtube.com/watch?v=A9ubp50hb48",
    "isShort": false,
-   "views": 19497,
+   "views": 19655,
    "description": "Most of us picture a payment as a single API call. Money leaves the buyer, money reaches your account, done. It isn't. Behind that one Pay button is a distributed system of banks, card networks, retries, timeouts and asynchronous events. \n\nIn this video I build a complete payment system on PayPal, checkout, subscriptions and webhooks, and then deliberately break it, because the happy path tells yo"
   },
   {
@@ -5366,7 +5390,7 @@
    "published": "2026-11-13T18:40:52+00:00",
    "url": "https://www.youtube.com/watch?v=tFau550Piy4",
    "isShort": false,
-   "views": 146270,
+   "views": 146356,
    "description": "Microsoft Outlook went down on November 12, along with parts of Teams, Copilot, SharePoint and other Microsoft 365 services. Microsoft said servers were dropping out of service, pushing extra load onto the rest. Some came back online, then went unresponsive again. In this video we break down why that happens: how a cascading failure starts, why the usual safety mechanisms can fall short, and why r"
   },
   {
@@ -5762,7 +5786,7 @@
    "published": "2026-11-11T16:10:58+00:00",
    "url": "https://www.youtube.com/watch?v=icK1JRoEb2E",
    "isShort": false,
-   "views": 59081,
+   "views": 59123,
    "description": "Megaspeed, a Singapore-based Nvidia cloud partner, reportedly imported at least $4.6 billion of Nvidia hardware, including more than 136,000 GPUs, in under three years (Bloomberg). Authorities are investigating whether it helped Chinese companies access chips that cannot be exported to China; Nvidia says its inspections found no evidence of that.\n\nWe use the case to explain how AI infrastructure a"
   },
   {
@@ -5930,7 +5954,7 @@
    "published": "2026-11-10T23:11:36+00:00",
    "url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
    "isShort": false,
-   "views": 259780,
+   "views": 260338,
    "description": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video, but let’s explore everything from how fast AI is accelerating AI, five benchmarks few others will talk about, why Simple Bench got saturated but meta-simple bench might not have, Internal model 4, remote labour automation a"
   },
   {
@@ -6938,7 +6962,7 @@
    "published": "2026-11-02T17:02:16+00:00",
    "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY",
    "isShort": false,
-   "views": 155100,
+   "views": 155250,
    "description": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they would release models they can’t control, with behavior they cannot verify, to Gemini 4 Carbon bursting onto the scene, some Amodei rationalization, de-tokenization and more…\n\n\nAI Insiders ($9!): https://www.patreon.com/AIE"
   },
   {
@@ -8140,78 +8164,6 @@
    "isShort": false,
    "views": 11756,
    "description": "Some of the most important financial data sits behind logins and anti-bot walls, with no API. Jay Sahnan and Arik Bird of Browserbase show how browser agents solve this through three case studies: Ramp fetching receipts at scale (over 30,000 manual hours saved), Bill paying across thousands of different vendor portals with one agent, and Stripe automating KYC checks. They also cover how Browserbas"
-  },
-  {
-   "id": "eQTOJZ6_NVU",
-   "channel": "Matthew Berman",
-   "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-   "lang": "en",
-   "title": "Sam Altman on What People Still Bring to an AI World",
-   "published": "2026-10-25T05:59:23+00:00",
-   "url": "https://www.youtube.com/shorts/eQTOJZ6_NVU",
-   "isShort": true,
-   "views": 11410,
-   "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
-  },
-  {
-   "id": "EaP3QcPa7us",
-   "channel": "Aish Reganti",
-   "channelId": "UCf9CdAgj8AHmpMwyoe67w7w",
-   "lang": "en",
-   "title": "Still grinding LeetCode? What AI coding interviews test",
-   "published": "2026-10-25T02:29:23+00:00",
-   "url": "https://www.youtube.com/shorts/EaP3QcPa7us",
-   "isShort": true,
-   "views": 5582,
-   "description": "Some of Silicon Valley's fastest growing startups have moved away from LeetCode-style interviews. They check 4 things: architecture, implementation choices, edge cases and verification.\n\n#CodingInterview #AIEngineering #SoftwareEngineering"
-  },
-  {
-   "id": "bBqP-w6DHFw",
-   "channel": "Matthew Berman",
-   "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-   "lang": "en",
-   "title": "Kimi K3.1 Invented the Benchmark Scores",
-   "published": "2026-10-24T23:22:44+00:00",
-   "url": "https://www.youtube.com/shorts/bBqP-w6DHFw",
-   "isShort": true,
-   "views": 18915,
-   "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V"
-  },
-  {
-   "id": "mHNKuH-9OxU",
-   "channel": "Y Combinator",
-   "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
-   "lang": "en",
-   "title": "Why Inference Matters 12x More Than Training | YC Paper Club",
-   "published": "2026-10-24T14:00:08+00:00",
-   "url": "https://www.youtube.com/watch?v=mHNKuH-9OxU",
-   "isShort": false,
-   "views": 47739,
-   "description": "This week’s Paper Club is all about inference. \n\nFor every FLOP spent training a model, roughly six go to serving it each year — and getting that part right has produced over $220 billion in market cap in the last decade. But inference is much more than calling model.forward. Every token has to move through a complicated stack of routing, caching, scheduling, kernels, memory, and hardware, all whi"
-  },
-  {
-   "id": "46PfUDixlEQ",
-   "channel": "Codebasics",
-   "channelId": "UCh9nVJoWXmFb7sLApWGcLPQ",
-   "lang": "en",
-   "title": "We Asked Google DeepMind Engineers How to Get Hired",
-   "published": "2026-10-24T13:30:09+00:00",
-   "url": "https://www.youtube.com/watch?v=46PfUDixlEQ",
-   "isShort": false,
-   "views": 19578,
-   "description": "We kidnapped a Google engineer (for a podcast, relax) and he told us everything. 🎬 \n \nWe went to Google's NYC office and sat down with Thor and Jack two people who work on frontier AI. We cover what it takes to get hired at Google, how modern voice models work, what managed agents are and why they matter, how AI systems get evaluated, and what security looks like for AI.\n\nResources: https://www.ka"
-  },
-  {
-   "id": "pW2ktrJlsyE",
-   "channel": "Prompt Engineering",
-   "channelId": "UCDq7SjbgRKty5TgGafW8Clg",
-   "lang": "en",
-   "title": "Harness² Explained: Self-Improving Agents Without Training",
-   "published": "2026-10-24T13:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=pW2ktrJlsyE",
-   "isShort": false,
-   "views": 92023,
-   "description": "Harness² is a research framework from Google Cloud AI Research and Northwestern University that lets an AI agent rewrite its own harness (its prompts, skills, scripts, subagents and control-loop hooks) for every new task, without retraining the model. In this video I explain how it improves a harness with no answer key (Propose, Probe, Compose), why it has two levels of recursion with an experienc"
   }
  ]
 }
